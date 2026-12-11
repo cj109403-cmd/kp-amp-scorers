@@ -1,0 +1,20 @@
+{
+  "full_A_deployment_window_rows": 314,
+  "same_deployment_reference_max_abs": {
+    "rank_score": 0.0,
+    "threshold_score": 0.0,
+    "p16": 0.0
+  },
+  "single_batch_max_abs_on_six_rows": {
+    "rank_score": 0.0,
+    "threshold_score": 0.0,
+    "p16": 0.0
+  },
+  "legacy_rows_exact": 490,
+  "n_unique_development_residue_keys": 482,
+  "residue_source_sha256": "8cd5b0a4737caa44e3dd33a37edfac0eb7263e989da0b11ecbd9e7f8e0c20ecd",
+  "padded_residue_sha256": "871566bec9b2dd89ddd30eda7866085603e1955951346a0fd4c630e8fe22f3bb",
+  "packed_residue_sha256": "428afa498e74cba5d9b05da14e6124d715ebf5ae743f84e25a6f6660c5bbeded",
+  "reference_npz_sha256": "5d17c41b39c09800a2805c5b6c193ef635129288d8f37deb55c1f2807634da5b",
+  "type": "Deployment parity against the existing full-A scorer. This comparison uses no activity labels and does not estimate predictive generalization."
+}

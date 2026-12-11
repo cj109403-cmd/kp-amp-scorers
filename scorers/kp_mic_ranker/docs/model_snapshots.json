@@ -1,0 +1,99 @@
+{
+  "pepbert": {
+    "snapshot": "models--dzjxzyd--PepBERT-large-UniRef50/snapshots/a2f2ae4587b0b080288498da10060f75f7f0eba8",
+    "files": [
+      {
+        "path": ".gitattributes",
+        "bytes": 1519
+      },
+      {
+        "path": "README.md",
+        "bytes": 2714
+      },
+      {
+        "path": "config.py",
+        "bytes": 1057
+      },
+      {
+        "path": "dataset.py",
+        "bytes": 2757
+      },
+      {
+        "path": "dataset_embed.py",
+        "bytes": 2470
+      },
+      {
+        "path": "model.py",
+        "bytes": 9821
+      },
+      {
+        "path": "tmodel_16.pt",
+        "bytes": 59540474
+      },
+      {
+        "path": "tokenizer.json",
+        "bytes": 1713
+      },
+      {
+        "path": "train.py",
+        "bytes": 10980
+      }
+    ],
+    "total_logical_bytes": 59573505,
+    "pooled_dim": 320
+  },
+  "esmc": {
+    "snapshot": "models--biohub--ESMC-600M/snapshots/5e366569e675ad5ae3512f66bf0b53ffe80ee83e",
+    "files": [
+      {
+        "path": "config.json",
+        "bytes": 1114
+      },
+      {
+        "path": "model.safetensors",
+        "bytes": 2300201352
+      },
+      {
+        "path": "special_tokens_map.json",
+        "bytes": 171
+      },
+      {
+        "path": "tokenizer.json",
+        "bytes": 2879
+      },
+      {
+        "path": "tokenizer_config.json",
+        "bytes": 327
+      }
+    ],
+    "total_logical_bytes": 2300205843,
+    "pooled_dim": 1152
+  },
+  "prott5": {
+    "snapshot": "models--Rostlab--prot_t5_xl_half_uniref50-enc/snapshots/94a6abc029ae13029317b140b7424e012bf8dfbf",
+    "files": [
+      {
+        "path": "config.json",
+        "bytes": 656
+      },
+      {
+        "path": "pytorch_model.bin",
+        "bytes": 2416373051
+      },
+      {
+        "path": "special_tokens_map.json",
+        "bytes": 1787
+      },
+      {
+        "path": "spiece.model",
+        "bytes": 237990
+      },
+      {
+        "path": "tokenizer_config.json",
+        "bytes": 25
+      }
+    ],
+    "total_logical_bytes": 2416613509,
+    "pooled_dim": 1024
+  }
+}

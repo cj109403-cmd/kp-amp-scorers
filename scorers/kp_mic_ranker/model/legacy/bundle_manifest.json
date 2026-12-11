@@ -1,0 +1,35 @@
+{
+  "schema": "kp_mic_internal_v2",
+  "scope": "A development internal candidate scoring on three supplied frozen residue-mean embeddings",
+  "default_continuous": "activity_rank",
+  "chemical_alternative": "activity_rank_chemical_exploratory",
+  "T16_hit_rank": "hit16_rank_percentile",
+  "numeric_units": "mic_uM is a model estimate for 10-20 amino acids, interval limits use a separate proper-fit center",
+  "allowed_forms": [
+    "free",
+    "AMD"
+  ],
+  "weights_sha256": {
+    "base_heads.npz": "42b13c1555ff33f1e1d052246888e51292fd141b623f59084476bbb1c27065d5",
+    "continuous_heads.npz": "b5f71ef206866a048e915ae387493facf39a4eba0447aa28a42f85d114acb949",
+    "hit_head.npz": "9608ebffbf425c1bb08719cce17b143e1f6a9970fbdebee43e3c83c7e621b0e0"
+  },
+  "source_sha256": {
+    "chem_pattern.py": "1658391080912eee8223e2d18645e5d2912dde6324b8497775a8efa5e96d704b",
+    "hit_ranker.py": "5815785654f5cb5c038b596340dafc6d43179a60001056e43579a219e8fe7096",
+    "base_export.py": "7ae5d6c4325436a776296c62e3b14829bc33393eab9a6e98136c551e32be4c17",
+    "scoring.py": "8d4b48d0407dc9a3644643cd7a24edcc9019004029fb4550420908d1c1450679"
+  },
+  "qc_sha256": "242f5cc4d193f6b1eebe0960e8a7d67d23869219f19bdbeb2bf5ecebb1998daa",
+  "feature_order": [
+    "esmc",
+    "pepbert",
+    "prott5"
+  ],
+  "feature_dims": [
+    1152,
+    320,
+    1024
+  ],
+  "input_row_contract": "Each feature matrix has exactly one row per feature_sequences entry. Repeats must have identical vectors."
+}

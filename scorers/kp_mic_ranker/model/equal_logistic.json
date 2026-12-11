@@ -1,0 +1,25 @@
+{
+  "schema": "kmic-a-equal-logistic-v1",
+  "source_score": "residue_threshold_equal",
+  "length_window": [
+    10,
+    20
+  ],
+  "threshold_um": 16,
+  "positive": "determined MIC <=16 uM",
+  "centering": 0.5,
+  "intercept": -0.5135573738742825,
+  "slope_on_equal_rank": 2.758322400859492,
+  "fit_reference": "original repaired fivefold strict OOF, A development entities",
+  "n_fit": 305,
+  "n_hit": 110,
+  "n_fit_components": 154,
+  "equal_penalty_base": 0.005,
+  "training_oof_sha256": {
+    "probability_oof": "b8ab3e580f6dedaeef4db77ee010ac2b0dca53e4170d57f2bcc4762159b88214",
+    "base_oof": "d3e4c99a764835f8cba04027919996e11557102a77964bf20e59903a68aedbf4",
+    "equal_rank_ieee_le_sha256": "510f4eea9dcc5a7035d0043d31d86bdc37037e3ab7d54a8ddf3ca69742842015"
+  },
+  "training_score_known_sha256": "716de9d1b498aab3869b3d98330280a16f06aa4e6b801d4d149fb23766dc877b",
+  "fit_routine_code_sha256": "0539c3e8b84efca366d403419bcdfb1a633c84a9511cb50a776112b76af5057c"
+}

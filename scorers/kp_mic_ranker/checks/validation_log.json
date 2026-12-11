@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-04",
+  "platform": "WSL; CPU; HF_HUB_OFFLINE=1; TRANSFORMERS_OFFLINE=1; CUDA_VISIBLE_DEVICES empty",
+  "decoder_weights_opened_during_packaging": false,
+  "checks": {
+    "code/replay_check.py": {
+      "exit_code": 0,
+      "seconds": 1.677,
+      "stdout": [
+        "assignment / experiment / score / Spearman / AUROC / hits@50 / hits@100",
+        "original current corrected 0.4896 0.6937 28 44",
+        "original screen residue_threshold_equal 0.4159 0.7190 33 47",
+        "eight-family-assignment mean current 0.4610 0.6684 26.12 42.50",
+        "eight-family-assignment mean screen 0.3667 0.6831 31.62 45.62",
+        "Rebuilt 12 family-isolated assignments; maximum difference across the 20 primary-fold model reconstructions: 1.11e-16.",
+        "Passed 92 original comparisons and replayed 16 additional observations."
+      ],
+      "stderr": []
+    },
+    "model/verify_deployment.py": {
+      "exit_code": 0,
+      "seconds": 0.524,
+      "stdout": [
+        "{",
+        "  \"full_fit_deployment_entities\": 314,",
+        "  \"maximum_absolute_differences\": {",
+        "    \"rank_score\": 0.0,",
+        "    \"threshold_score\": 0.0,",
+        "    \"p16\": 0.0",
+        "  }",
+        "}"
+      ],
+      "stderr": []
+    },
+    "checks/verify_predictor.py": {
+      "exit_code": 0,
+      "seconds": 0.876,
+      "stdout": [
+        "cache: three cases, two C-termini and synthesis flag matched",
+        "light: three cases, two C-termini and synthesis flag matched",
+        "Uncached sequence: explicit cache miss and successful light inference"
+      ],
+      "stderr": []
+    },
+    "code/fit_light_model.py": {
+      "exit_code": 0,
+      "seconds": 0.716,
+      "stdout": [
+        "{",
+        "  \"coverage\": \"original strict five-fold, A development, length 10..20\",",
+        "  \"exact_n\": 186,",
+        "  \"lab16_n\": 305,",
+        "  \"spearman\": 0.2709854858725784,",
+        "  \"auroc16\": 0.6165967365967366,",
+        "  \"brier16\": 0.23749879178935132,",
+        "  \"prevalence_reference_brier\": 0.2349385107389716",
+        "}"
+      ],
+      "stderr": []
+    },
+    "code/refit_fivefold.py": {
+      "exit_code": 0,
+      "seconds": 12.721,
+      "stdout": [
+        "Completed four independent fits for outer fold 1",
+        "Completed four independent fits for outer fold 2",
+        "Completed four independent fits for outer fold 3",
+        "Completed four independent fits for outer fold 4",
+        "Completed four independent fits for outer fold 5",
+        "{\"method\": \"rank\", \"entity_count\": 490, \"max_score_difference\": 0.002557544757033292, \"mean_score_difference\": 7.292637789078023e-05, \"spearman_window\": 0.48974131502997525, \"auroc16_window\": 0.6937529137529137, \"hits16_50\": 28, \"hits16_100\": 44}",
+        "{\"method\": \"screen\", \"entity_count\": 490, \"max_score_difference\": 0.001278772378516646, \"mean_score_difference\": 3.646318894538999e-05, \"spearman_window\": 0.4159431632296313, \"auroc16_window\": 0.7190209790209791, \"hits16_50\": 33, \"hits16_100\": 47}"
+      ],
+      "stderr": []
+    }
+  }
+}

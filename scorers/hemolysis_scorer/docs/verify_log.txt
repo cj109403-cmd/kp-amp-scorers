@@ -1,0 +1,30 @@
+verify_log.txt -- checks run BEFORE packaging, on the machine that trained the head (2026-12-07). Numbers are as printed by the scripts.
+The check of the final zip (a fresh folder: the ESM-C leg with the README step-7 command, the HemoPI2 leg in the sandbox, merge, input validation; the other README steps were not run, see README section 9) is recorded outside the package, next to the zip: fresh_check_h3_hemolysis_scorer_v1.txt.
+
+1. head export
+   n_train 1137 (hemolytic 413), C = 0.01 (mean inner AUROC per C 1e-4..1: 0.752, 0.794, 0.811, 0.790, 0.774); amide-flag training mean 0.7177.
+   The exported arrays (mean, scale, coef, intercept) reproduce the head of the research pipeline on 200 training rows: max |difference| 0.00e+00.
+
+2. example, package path vs research path
+   12 synthetic demo peptides, ESM-C head score: scored with the package code and model/h3_esmc_head_v1.npz vs scored with the research code (single-batch embedding, in-process head): max |difference| 0.00e+00, Spearman 1.000000.
+   The demo peptides were checked against the development sequences: 0 identical, 0 contained, 0 shared 8-mers, max normalised BLOSUM62 similarity 0.467.
+
+3. ESM-C fingerprint (3 fixed synthetic probe peptides, reference vectors in model/esmc_fingerprint.npz, gate: cosine >= 0.9999)
+   min cosine 1.0000000000000 on cuda (NVIDIA GeForce RTX 5090 Laptop GPU, torch 2.11.0+cu130) and 0.9999999999999 on cpu (12-digit rounding of 0.99999999999989).
+
+4. CPU vs expected output (example_expected_output.tsv was produced on the GPU)
+   score_both.py --device cpu --skip-hemopi2: 12 peptides, max |difference| of esmc_head_score 9e-06 (tolerance 1e-3); about 5 s in total.
+
+5. HemoPI2 leg, inside the project's isolated sandbox (empty network namespace, unprivileged user; all 16 isolation self-tests passed, one of them the functional Windows-executable test; model hash matched 63973510...)
+   T1 code/score_hemopi2.py on example_input.tsv: 12 scored.
+   T2 same peptides with the project's registered sandbox scorer: raw scores identical (12/12; 10 distinct values on the 0.005 grid).
+   T3 score_both.py --skip-esmc (orchestrator and the HemoPI2 subprocess call): hemopi2_score equals T1 to 6 decimals, ESM columns NA.
+      (This pre-packaging run used an earlier version of the code; the final code is re-tested in the fresh-folder check, see fresh_check_h3_hemolysis_scorer_v1.txt.)
+   T4 FASTA input: scores identical to T1.
+   T5 wrong --hemopi2-dir: refused (exit 1); existing output file: refused (exit 1).
+   The sandbox was unregistered after the run; its image hash is unchanged.
+
+6. not covered by these checks
+   score_both.py with both models in one call, and therefore the success path of check_install.py (HemoPI2 only runs in the sandbox, ESM-C is not in the sandbox); the download commands; pip install of the environments; other operating systems and other GPUs; the options --no-hash-check, --hemopi2-scores, --batch-size, --allow-other-sklearn in most combinations.
+
+7. CPU memory and time (example, 12 peptides, --device cpu, hash check on): peak resident memory 4.71 GB (/usr/bin/time -v), 5.3 s wall clock in total. Larger batches need more memory (default batch size 16).
