@@ -1,0 +1,1 @@
+预登记冻结 2026-12-11T06:23:29Z（sha256 前 8 位 033cfc26），早于任何投票组合的结果。脚本 scripts/e1_vote.py（哈希见 SCRIPT_SHA256SUMS.txt）按预登记写，并追加了一段「探索性（事后）」：E1 在更严的 C1 线对各规则 C5 的差，单独存 out/vote_exploratory_E1C1_vs_ensembleC5.tsv，不影响主结果（主结果文件与追加前逐字节相同）。
