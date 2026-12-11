@@ -1,0 +1,25 @@
+set	organism	n
+cal_easy	Bacillus subtilis (strain 168)	30
+cal_easy	Dictyostelium discoideum (Social amoeba)	24
+cal_easy	Saccharomyces cerevisiae (strain ATCC 204508 / S288c) (Baker's yeast)	23
+cal_easy	Homo sapiens (Human)	22
+cal_easy	Escherichia coli (strain K12)	21
+cal_easy	Arabidopsis thaliana (Mouse-ear cress)	14
+cal_easy	Bos taurus (Bovine)	13
+cal_easy	Rattus norvegicus (Rat)	13
+eval_easy	Escherichia coli (strain K12)	18
+eval_easy	Mus musculus (Mouse)	15
+eval_easy	Bacillus subtilis (strain 168)	13
+eval_easy	Homo sapiens (Human)	13
+eval_easy	Saccharomyces cerevisiae (strain ATCC 204508 / S288c) (Baker's yeast)	13
+eval_easy	Schizosaccharomyces pombe (strain 972 / ATCC 24843) (Fission yeast)	10
+eval_easy	Bos taurus (Bovine)	8
+eval_easy	Dictyostelium discoideum (Social amoeba)	7
+eval_hard	Saccharomyces cerevisiae (strain ATCC 204508 / S288c) (Baker's yeast)	25
+eval_hard	Homo sapiens (Human)	14
+eval_hard	Dictyostelium discoideum (Social amoeba)	11
+eval_hard	Bacillus subtilis (strain 168)	10
+eval_hard	Mus musculus (Mouse)	10
+eval_hard	Schizosaccharomyces pombe (strain 972 / ATCC 24843) (Fission yeast)	10
+eval_hard	Archaeoglobus fulgidus (strain ATCC 49558 / DSM 4304 / JCM 9628 / NBRC 100126 / VC-16)	8
+eval_hard	Bos taurus (Bovine)	8

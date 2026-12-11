@@ -1,0 +1,29 @@
+rule	matched	newly_removed
+keyword contains 'antimicrobial'	0	0
+keyword contains 'antibiotic'	66	66
+keyword contains 'bacteriocin'	25	24
+keyword contains 'defensin'	0	0
+keyword contains 'fungicide'	0	0
+keyword contains 'toxin'	5356	5354
+keyword contains 'antiviral'	157	154
+keyword contains 'defense'	594	451
+keyword contains 'immunity'	200	167
+keyword contains 'cytolysis'	304	123
+keyword contains 'hemolysis'	82	0
+keyword contains 'secreted'	9274	3983
+keyword contains 'signal'	4905	855
+keyword contains 'neuropeptide'	1183	21
+keyword contains 'hormone'	701	11
+keyword contains 'amidation'	2594	11
+keyword contains 'knottin'	1340	9
+keyword contains 'cleavage on pair of basic residues'	941	5
+keyword contains 'pheromone'	63	22
+keyword contains 'cytokine'	120	9
+keyword contains 'chemokine'	0	0
+keyword contains 'antibacterial'	0	0
+keyword contains 'antifungal'	0	0
+signal peptide annotated	4521	0
+propeptide annotated	2894	468
+mature peptide chain annotated	5301	263
+subcellular location Secreted/extracellular	9322	48
+protein name matches antimicrobial/toxin/defence word list	4875	35

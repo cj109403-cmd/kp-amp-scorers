@@ -1,0 +1,5 @@
+config	vs	metric	point	lo	hi	verdict	n_pos	n_neg
+S7_amPEPpy_own_isolated_easy	amPEPpy	d_auroc	0.13365179241470881	0.021955051179350277	0.2570740044235553	E1 better	102	1019
+S7_amPEPpy_own_isolated_easy	amPEPpy	d_rec_fpr5	0.4411764705882353	0.10388490819525306	0.6786210317460317	E1 better	102	1019
+S7_amPEPpy_own_isolated_easy	Net charge	d_auroc	0.04257345725336259	0.027405685027985377	0.07152253486813358	E1 better	102	1019
+S7_amPEPpy_own_isolated_easy	Net charge	d_rec_fpr5	0.42156862745098034	0.12328518959698227	0.6628875968992248	E1 better	102	1019

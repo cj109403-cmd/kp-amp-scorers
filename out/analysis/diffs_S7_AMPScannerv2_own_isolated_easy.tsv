@@ -1,0 +1,5 @@
+config	vs	metric	point	lo	hi	verdict	n_pos	n_neg
+S7_AMPScannerv2_own_isolated_easy	AMP Scanner v2	d_auroc	0.06095742984693875	-0.010033675182944292	0.1306008153061225	cannot separate	112	1120
+S7_AMPScannerv2_own_isolated_easy	AMP Scanner v2	d_rec_fpr5	0.3125	0.06556994024819975	0.47244094488188976	E1 better	112	1120
+S7_AMPScannerv2_own_isolated_easy	Net charge	d_auroc	0.056394392669746995	0.03207457867930644	0.09502720219122424	E1 better	113	1130
+S7_AMPScannerv2_own_isolated_easy	Net charge	d_rec_fpr5	0.4336283185840708	0.15496279069767438	0.6713059873787902	E1 better	113	1130

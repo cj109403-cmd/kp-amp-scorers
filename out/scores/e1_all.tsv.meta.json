@@ -1,0 +1,21 @@
+{
+  "n": 4967,
+  "order": "sorted",
+  "batch": 32,
+  "seconds": 42.2,
+  "input_sha256": "14c9434cb859b80707572e137f5ad6062c303c7ae6ce654aee86705bd6df6a5c",
+  "esmc_dir": "<ESM-C 600M snapshot folder, HF biohub/ESMC-600M @ 5e366569e675ad5ae3512f66bf0b53ffe80ee83e>",
+  "model_dir": "model",
+  "gpu": "NVIDIA GeForce RTX 5090 Laptop GPU",
+  "python": "3.12.16",
+  "versions": {
+    "torch": "2.11.0+cu130",
+    "esm": "3.4.1.post1",
+    "transformers": "4.57.6",
+    "peft": "0.22.0",
+    "numpy": "2.5.5",
+    "biopython": "1.88",
+    "safetensors": "0.8.0"
+  },
+  "note": "E1 is read on the frozen reference ruler; it is not a probability; thresholds are not validated on this ruler"
+}

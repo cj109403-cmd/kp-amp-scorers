@@ -1,0 +1,76 @@
+positives to match: 126
+UniProt pool file: (55808, 12) | reviewed: {'reviewed': np.int64(55808)}
+pool after exclusions: 43696 of 55808 proteins
+   rule keyword contains 'antimicrobial': matched 0, newly removed 0
+   rule keyword contains 'antibiotic': matched 66, newly removed 66
+   rule keyword contains 'bacteriocin': matched 25, newly removed 24
+   rule keyword contains 'defensin': matched 0, newly removed 0
+   rule keyword contains 'fungicide': matched 0, newly removed 0
+   rule keyword contains 'toxin': matched 5356, newly removed 5354
+   rule keyword contains 'antiviral': matched 157, newly removed 154
+   rule keyword contains 'defense': matched 594, newly removed 451
+   rule keyword contains 'immunity': matched 200, newly removed 167
+   rule keyword contains 'cytolysis': matched 304, newly removed 123
+   rule keyword contains 'hemolysis': matched 82, newly removed 0
+   rule keyword contains 'secreted': matched 9274, newly removed 3983
+   rule keyword contains 'signal': matched 4905, newly removed 855
+   rule keyword contains 'neuropeptide': matched 1183, newly removed 21
+   rule keyword contains 'hormone': matched 701, newly removed 11
+   rule keyword contains 'amidation': matched 2594, newly removed 11
+   rule keyword contains 'knottin': matched 1340, newly removed 9
+   rule keyword contains 'cleavage on pair of basic residues': matched 941, newly removed 5
+   rule keyword contains 'pheromone': matched 63, newly removed 22
+   rule keyword contains 'cytokine': matched 120, newly removed 9
+   rule keyword contains 'chemokine': matched 0, newly removed 0
+   rule keyword contains 'antibacterial': matched 0, newly removed 0
+   rule keyword contains 'antifungal': matched 0, newly removed 0
+   rule signal peptide annotated: matched 4521, newly removed 0
+   rule propeptide annotated: matched 2894, newly removed 468
+   rule mature peptide chain annotated: matched 5301, newly removed 263
+   rule subcellular location Secreted/extracellular: matched 9322, newly removed 48
+   rule protein name matches antimicrobial/toxin/defence word list: matched 4875, newly removed 35
+window features ready (lazy per length); pool proteins 43696
+[1s] old-style public union (stage-1 loaders): 68717 (stage-1 reported 68717)
+[7s] Peptipedia records 3983654, unique 3983086
+[8s] families {'DBAASP_full_list': 20178, 'DRAMP': 33810, 'APD6': 3308, 'dbAMP3': 35473, 'CAMPR4': 22486, 'GRAMPA': 6760, 'SATPdb': 15923, 'Hemolytik2': 6519, 'HemoPI': 4947, 'StarPepDB': 45120} | PUB curated union 80312 | TD_ref 7784 | AMPSphere 863498 | Peptipedia 3983086
+E1 development table sequences: 7508 (training sequences of #1; sequences only)
+literature + public hard-negative sequences to stay away from: 557
+library buckets: {'TD_ref': 7784, 'PUB': 80312, 'E1_dev': 7508, 'LIT245': 557, 'AMPSphere': 863498}
+matched 10/126 positives; accepted windows 350; proteins used 350
+matched 20/126 positives; accepted windows 700; proteins used 700
+matched 30/126 positives; accepted windows 1050; proteins used 1050
+matched 40/126 positives; accepted windows 1400; proteins used 1400
+matched 50/126 positives; accepted windows 1750; proteins used 1750
+matched 60/126 positives; accepted windows 2100; proteins used 2100
+matched 70/126 positives; accepted windows 2450; proteins used 2450
+matched 80/126 positives; accepted windows 2800; proteins used 2800
+matched 90/126 positives; accepted windows 3150; proteins used 3150
+matched 100/126 positives; accepted windows 3500; proteins used 3500
+matched 110/126 positives; accepted windows 3850; proteins used 3850
+matched 120/126 positives; accepted windows 4200; proteins used 4200
+peer training files amPEPpy: 22941 sequences; negatives overlapping (exact/<=3 edits/>=80%): 3 of 4410
+peer training files AMPlify: 7797 sequences; negatives overlapping (exact/<=3 edits/>=80%): 4 of 4410
+peer training files AMPScannerV2: 3164 sequences; negatives overlapping (exact/<=3 edits/>=80%): 0 of 4410
+second implementation (plain DP) checked 40 sampled negatives against TD_ref/E1 dev/literature: 364807 pair comparisons, hits found: 0
+SOURCE COMPOSITION of the negatives:
+      set    n  n_proteins  ribosomal_share  n_organisms
+ cal_easy 1890        1890         0.354497          942
+eval_easy 1260        1260         0.363492          763
+eval_hard 1260        1260         0.655556          745
+MATCH QUALITY (standardised mean difference negatives - positives):
+      set  feature  pos_mean  neg_mean  pos_median  neg_median    smd mean_match_dist
+eval_hard   length   19.0873   19.0873       19.00     19.0000  0.000           0.305
+eval_hard   charge    5.8492    5.7968        6.00      6.0000 -0.025           0.305
+eval_hard  kr_frac    0.3279    0.3231        0.35      0.3500 -0.042           0.305
+eval_hard hyd_frac    0.4891    0.4778        0.50      0.4783 -0.118           0.305
+eval_hard   w_frac    0.0427    0.0240        0.00      0.0000 -0.267           0.305
+eval_easy   length   19.0873   19.0873       19.00     19.0000  0.000                
+eval_easy   charge    5.8492    0.7968        6.00      1.0000 -2.017                
+eval_easy  kr_frac    0.3279    0.1535        0.35      0.1333 -1.546                
+eval_easy hyd_frac    0.4891    0.3963        0.50      0.3889 -0.815                
+eval_easy   w_frac    0.0427    0.0080        0.00      0.0000 -0.550                
+ cal_easy   length   19.0873   19.0873       19.00     19.0000  0.000                
+ cal_easy   charge    5.8492    0.7820        6.00      1.0000 -1.973                
+ cal_easy  kr_frac    0.3279    0.1542        0.35      0.1364 -1.535                
+ cal_easy hyd_frac    0.4891    0.3979        0.50      0.3889 -0.792                
+ cal_easy   w_frac    0.0427    0.0068        0.00      0.0000 -0.569                

@@ -1,0 +1,4 @@
+model	status	reason
+AMPlify	OK	validated
+AMPScannerV2	OK	validated
+ampir	OK	validated (sanity)

@@ -1,0 +1,9 @@
+model	n	max_dev	tol	nan_mismatch	status
+E1	175	0.006504295923105405	0.05	0	OK
+APEX	175	0.0	0.001	0	OK
+amPEPpy	175	0.0	2e-06	0	OK
+Macrel	175	0.0	2e-06	0	OK
+AMPlify prob	175	0.0	1e-05	0	OK
+AMPlify log	175	0.0	0.001	0	OK
+AMP Scanner v2	175	0.0	1e-05	0	OK
+ampir	175	1.0602629885170245e-13	1e-06	0	OK

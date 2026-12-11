@@ -1,0 +1,458 @@
+batch	rec	seq	paper	comp	um	endpoint	mbc_mix	multi	conflict	doubtful	audit	strain_class	resist	cterm	raw	strain	excluded	paper_key
+1	M0015	KIQKKIIKKIGRWW	PMID:40906360	eq	140.3	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	amidated	256 µg/mL	ATCC 27736	0	PMID:40906360
+1	M0023	KKILGGMAKAVRWW	PMID:40906360	eq	77.9	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	amidated	128 µg/mL	ATCC 27736	0	PMID:40906360
+1	M0031	VHKLAKGIFKRWW	PMID:40906360	eq	153.5	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	amidated	256 µg/mL	ATCC 27736	0	PMID:40906360
+1	M0095	GIGKFLKKAKKFGKAFVKILKK	PMID:42414289	eq	3.228	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	NR	8 µg/mL	ATCC 700603	0	PMID:42414289
+1	M0101	GVGKKLWFALKKPLGLVKFFKLL	PMID:42414289	eq	6.081	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	NR	16 µg/mL	ATCC 700603	0	PMID:42414289
+1	M0445	WRKLLLRGTTCLLQVAAP	PMID:43065981	gt	100.0	MIC	0	0	0	0	batch1_unaudited	NR	multidrug-resistant	NR	>100 µM	NR	0	PMID:43065981
+1	M0455	WRKLLLRGTTCLLQVAAP	PMID:43065981	gt	100.0	MIC	0	0	0	0	batch1_unaudited	NR	multidrug-resistant	NR	>100 µM	NR	0	PMID:43065981
+1	M0465	WRKLWLRAITLLRQWARR	PMID:43065981	eq	16.0	MIC	0	0	0	0	batch1_unaudited	NR	multidrug-resistant	NR	16 µM	NR	0	PMID:43065981
+1	M0475	WRKLWLRAITLLRQWARR	PMID:43065981	eq	8.0	MIC	0	0	0	0	batch1_unaudited	NR	multidrug-resistant	NR	8 µM	NR	0	PMID:43065981
+1	M0668	SLGSFLKGVGKGLATVGK	PMID:42653830	eq	128.0	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	amidated	128 µM	ATCC 43816	0	PMID:42653830
+1	M0678	SLGSFLKGVGK	PMID:42653830	gt	128.0	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	amidated	>128 µM	ATCC 43816	0	PMID:42653830
+1	M0707	ALWKTLLKKVLKAAAK	PMID:41658863	eq	7.014	MIC	0	0	0	0	batch1_unaudited	reference_collection	ESBL-producing	NR	12.5 µg/mL	ATCC 700603	0	PMID:41658863
+1	M0708	ALWKTLLKKVLKAAAK	PMID:41658863	eq	7.014	MIC	0	0	0	0	batch1_unaudited	clinical_isolate	ESBL and NDM-producing	NR	12.5 µg/mL	NR	0	PMID:41658863
+1	M0723	IIKGKLAKGVLLFVL	PMID:41830638	eq	19.5	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	amidated	19.5 µM	ATCC 43816	0	PMID:41830638
+1	M0727	IIKLLGKLAKGVL	PMID:41830638	eq	37.5	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	amidated	37.5 µM	ATCC 43816	0	PMID:41830638
+1	M0732	IIKLLGKLAKFVL	PMID:41830638	eq	4.7	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	amidated	4.7 µM	ATCC 43816	0	PMID:41830638
+1	M0740	IKLLGKLAKFVL	PMID:41830638	eq	37.0	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	amidated	37 µM	ATCC 43816	0	PMID:41830638
+1	M0743	IKLLGKLAKKFVL	PMID:41830638	eq	35.0	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	amidated	35 µM	ATCC 43816	0	PMID:41830638
+1	M0747	IIKKLLGKLAKFVL	PMID:41830638	eq	4.6	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	amidated	4.6 µM	ATCC 43816	0	PMID:41830638
+1	M0753	IIKLLGKKLAKFVL	PMID:41830638	eq	18.4	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	amidated	18.4 µM	ATCC 43816	0	PMID:41830638
+1	M0758	IIKLLKKGVLAKFVL	PMID:41830638	eq	18.6	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	amidated	18.6 µM	ATCC 43816	0	PMID:41830638
+1	M0766	INIKDILAKLVKVLGHV	PMID:41830638	eq	20.0	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	amidated	20 µM	ATCC 43816	0	PMID:41830638
+1	M0772	GVIKSVLKGVAKTVALGML	PMID:41830638	eq	5.0	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	amidated	5 µM	ATCC 43816	0	PMID:41830638
+1	M0778	GIGKFLKKAKKFGKAFVKILKK	PMID:41830638	eq	8.6	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	amidated	8.6 µM	ATCC 43816	0	PMID:41830638
+1	M0806	GLLKRIKTLL	PMID:42655026	eq	256.0	MIC	0	0	0	0	batch1_unaudited	reference_collection	KPC+	amidated	256 µM	ATCC 1705	0	PMID:42655026
+1	M0807	GLLKRIKTLL	PMID:42655026	eq	256.0	MIC	0	0	0	0	batch1_unaudited	reference_collection	KPC-	amidated	256 µM	ATCC 1706	0	PMID:42655026
+1	M0813	KIAKRIWKILRR	PMID:42859788	eq	79.11	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	amidated	125 µg/mL	ATCC 27736	0	PMID:42859788
+1	M0818	GLLDTLKGAAKNVVGGLASKVMEKL	PMID:42450244	eq	16.0	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	amidated	16 µM	ATCC 13883	0	PMID:42450244
+1	M0825	RKKRRQRRRGGCWTFSIPPRPF	PMID:42519253	eq	8.0	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	amidated	8 µM	ATCC 43861	0	PMID:42519253
+1	M1106	MKSINLKKVVKSIIKKILNSSF	PMID:39792785	eq	50.81	MIC	0	0	0	0	batch1_unaudited	clinical_isolate	multidrug-resistant	NR	128 µg/mL	328-83	0	PMID:39792785
+1	M1171	KWIRRIIRRYVCFFRKFI	PMID:41632401	eq	4.0	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	free	4 µM	ATCC 700603	0	PMID:41632401
+1	M1161	KLLKIGLKSFARVLKKVL	PMID:40645962	eq	8.0	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	free	8 µM	ATCC 13883	0	PMID:40645962
+1	M1172	WLGSALKIGAKLL	PMID:40645962	eq	80.0	MIC	0	0	1	0	batch1_unaudited	reference_collection	NR	free	80 µM	ATCC 13883	0	PMID:40645962
+1	M1183	KLWNSKLARKIRTKGLKYVKNFAK	PMID:40645962	eq	64.0	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	free	64 µM	ATCC 13883	0	PMID:40645962
+1	M1194	LKLKSILGKLGVIL	PMID:40645962	eq	64.0	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	free	64 µM	ATCC 13883	0	PMID:40645962
+1	M1216	GKWLISSLVAKHL	PMID:40645962	eq	80.0	MIC	0	0	1	0	batch1_unaudited	reference_collection	NR	free	80 µM	ATCC 13883	0	PMID:40645962
+1	M1238	KLKKLRKWIYRIV	PMID:40645962	eq	64.0	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	free	64 µM	ATCC 13883	0	PMID:40645962
+1	M1249	FLKKIWRSKLVKRL	PMID:40645962	eq	80.0	MIC	0	0	1	0	batch1_unaudited	reference_collection	NR	free	80 µM	ATCC 13883	0	PMID:40645962
+1	M1260	KRRRASPLWKRRRFLSMLKARAK	PMID:40645962	eq	80.0	MIC	0	0	1	0	batch1_unaudited	reference_collection	NR	free	80 µM	ATCC 13883	0	PMID:40645962
+1	M1271	LTKWLGKLGVIL	PMID:40645962	eq	80.0	MIC	0	0	1	0	batch1_unaudited	reference_collection	NR	free	80 µM	ATCC 13883	0	PMID:40645962
+1	M1293	KFLARLVFRKFILL	PMID:40645962	eq	64.0	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	free	64 µM	ATCC 13883	0	PMID:40645962
+1	M1304	KNKRFIRNLRSNLYQKIIKSTKSLL	PMID:40645962	eq	32.0	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	free	32 µM	ATCC 13883	0	PMID:40645962
+1	M1315	KWLGKLGVILSHL	PMID:40645962	eq	80.0	MIC	0	0	1	0	batch1_unaudited	reference_collection	NR	free	80 µM	ATCC 13883	0	PMID:40645962
+1	M1326	RKFKWGKLFSTAKKLYKKGKKLSK	PMID:40645962	eq	80.0	MIC	0	0	1	0	batch1_unaudited	reference_collection	NR	free	80 µM	ATCC 13883	0	PMID:40645962
+1	M1337	FIKKLWRSKLAKKLRAKGRELLK	PMID:40645962	eq	80.0	MIC	0	0	1	0	batch1_unaudited	reference_collection	NR	free	80 µM	ATCC 13883	0	PMID:40645962
+1	M1348	RRVKRFKKFFMKL	PMID:40645962	eq	80.0	MIC	0	0	1	0	batch1_unaudited	reference_collection	NR	free	80 µM	ATCC 13883	0	PMID:40645962
+1	M1359	VNSFKIGGFIKKLWRSKLAKKLRAK	PMID:40645962	eq	80.0	MIC	0	0	1	0	batch1_unaudited	reference_collection	NR	free	80 µM	ATCC 13883	0	PMID:40645962
+1	M1370	RFGSFLKKVWKSKLAKKL	PMID:40645962	eq	80.0	MIC	0	0	1	0	batch1_unaudited	reference_collection	NR	free	80 µM	ATCC 13883	0	PMID:40645962
+1	M1395	GLWDTIKQAGKKIFLSVLDKIR	PMID:40820244	eq	16.0	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	amidated	16 µM	ATCC 43816	0	PMID:40820244
+1	M1420	PFKISIHL	PMID:40691752	eq	32.0	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	NR	32 µM	K. pneumoniae ATCC 700603	0	PMID:40691752
+1	M1421	PFKISIHL	PMID:40691752	eq	32.0	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	NR	32 µM	K. pneumoniae ATCC 43816	0	PMID:40691752
+1	M1422	PFKISIHL	PMID:40691752	eq	64.0	MIC	0	0	0	0	batch1_unaudited	clinical_isolate	carbapenem-resistant	NR	64 µM	K. pneumoniae 17	0	PMID:40691752
+1	M1423	PFKISIHL	PMID:40691752	eq	64.0	MIC	0	0	0	0	batch1_unaudited	clinical_isolate	carbapenem-resistant	NR	64 µM	K. pneumoniae 27	0	PMID:40691752
+1	M1424	PFKISIHL	PMID:40691752	eq	16.0	MIC	0	0	0	0	batch1_unaudited	clinical_isolate	carbapenem-resistant	NR	16 µM	K. pneumoniae 68	0	PMID:40691752
+1	M1425	PFKISIHL	PMID:40691752	eq	64.0	MIC	0	0	0	0	batch1_unaudited	clinical_isolate	carbapenem-resistant	NR	64 µM	K. pneumoniae 76	0	PMID:40691752
+1	M1426	PFKISIHL	PMID:40691752	eq	64.0	MIC	0	0	0	0	batch1_unaudited	clinical_isolate	carbapenem-resistant	NR	64 µM	K. pneumoniae 104	0	PMID:40691752
+1	M1427	PFKISIHL	PMID:40691752	eq	128.0	MIC	0	0	0	0	batch1_unaudited	clinical_isolate	carbapenem-resistant	NR	128 µM	K. pneumoniae 106	0	PMID:40691752
+1	M1428	PFKISIHL	PMID:40691752	eq	64.0	MIC	0	0	0	0	batch1_unaudited	clinical_isolate	carbapenem-resistant	NR	64 µM	K. pneumoniae 110	0	PMID:40691752
+1	M1429	PFKISIHL	PMID:40691752	eq	64.0	MIC	0	0	0	0	batch1_unaudited	clinical_isolate	carbapenem-resistant	NR	64 µM	K. pneumoniae 135	0	PMID:40691752
+1	M1430	PFKISIHL	PMID:40691752	eq	64.0	MIC	0	0	0	0	batch1_unaudited	clinical_isolate	carbapenem-resistant	NR	64 µM	K. pneumoniae 139	0	PMID:40691752
+1	M1431	PFKISIHL	PMID:40691752	eq	64.0	MIC	0	0	0	0	batch1_unaudited	clinical_isolate	carbapenem-resistant	NR	64 µM	K. pneumoniae 169	0	PMID:40691752
+1	M1432	PFKISIHL	PMID:40691752	eq	128.0	MIC	0	0	0	0	batch1_unaudited	clinical_isolate	carbapenem-resistant	NR	128 µM	K. pneumoniae 242	0	PMID:40691752
+1	M1433	PFKISIHL	PMID:40691752	eq	64.0	MIC	0	0	0	0	batch1_unaudited	clinical_isolate	carbapenem-resistant	NR	64 µM	K. pneumoniae 260	0	PMID:40691752
+1	M1434	PFKISIHL	PMID:40691752	eq	64.0	MIC	0	0	0	0	batch1_unaudited	clinical_isolate	carbapenem-resistant	NR	64 µM	K. pneumoniae 289	0	PMID:40691752
+1	M1435	PFKISIHL	PMID:40691752	eq	64.0	MIC	0	0	0	0	batch1_unaudited	clinical_isolate	carbapenem-resistant	NR	64 µM	K. pneumoniae 395	0	PMID:40691752
+1	M1436	PFKISIHL	PMID:40691752	eq	64.0	MIC	0	0	0	0	batch1_unaudited	clinical_isolate	carbapenem-resistant	NR	64 µM	K. pneumoniae 627	0	PMID:40691752
+1	M1437	PFKISIHL	PMID:40691752	eq	64.0	MIC	0	0	0	0	batch1_unaudited	clinical_isolate	carbapenem-resistant	NR	64 µM	K. pneumoniae 642	0	PMID:40691752
+1	M1438	PFKISIHL	PMID:40691752	eq	64.0	MIC	0	0	0	0	batch1_unaudited	clinical_isolate	carbapenem-resistant	NR	64 µM	K. pneumoniae 689	0	PMID:40691752
+1	M1439	PFKISIHL	PMID:40691752	eq	64.0	MIC	0	0	0	0	batch1_unaudited	clinical_isolate	carbapenem-resistant	NR	64 µM	K. pneumoniae 699	0	PMID:40691752
+1	M1515	RRWFKIRMAAKLA	PMID:41341084	eq	38.88	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	amidated	64 µg/mL	ATCC 700603	0	PMID:41341084
+1	M1521	AIPKRLRRFYLRAIARRL	PMID:41341084	eq	7.052	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	amidated	16 µg/mL	ATCC 700603	0	PMID:41341084
+1	M1527	KWRKVRAKFWRKWLAGLINT	PMID:41341084	eq	6.257	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	amidated	16 µg/mL	ATCC 700603	0	PMID:41341084
+1	M1533	KWKKWVRAIKKLV	PMID:41341084	eq	4.756	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	amidated	8 µg/mL	ATCC 700603	0	PMID:41341084
+1	M1539	VKRFRRWWKPWRKILHLV	PMID:41341084	eq	6.39	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	amidated	16 µg/mL	ATCC 700603	0	PMID:41341084
+1	M1545	SKLWKKIVKALKAALKTL	PMID:41341084	eq	15.7	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	amidated	32 µg/mL	ATCC 700603	0	PMID:41341084
+1	M1551	RVLWIKRWIKRFFRP	PMID:41341084	eq	7.617	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	amidated	16 µg/mL	ATCC 700603	0	PMID:41341084
+1	M1557	IRFYWRRVQWRRIWRRLVR	PMID:41341084	eq	11.42	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	amidated	32 µg/mL	ATCC 700603	0	PMID:41341084
+1	M1563	RKKWAWYLLAKIAKKVK	PMID:41341084	eq	15.03	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	amidated	32 µg/mL	ATCC 700603	0	PMID:41341084
+1	M1569	LWRFKRWWWWKKIL	PMID:41341084	eq	15.01	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	amidated	32 µg/mL	ATCC 700603	0	PMID:41341084
+1	M1575	GIKKFAKLLKYIAGKL	PMID:41341084	eq	8.937	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	amidated	16 µg/mL	ATCC 700603	0	PMID:41341084
+1	M1581	RRWGKLIKKIAKKFGG	PMID:41341084	eq	8.486	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	amidated	16 µg/mL	ATCC 700603	0	PMID:41341084
+1	M1587	YKWVANVAKKLIKLLKVLK	PMID:41341084	eq	28.38	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	amidated	64 µg/mL	ATCC 700603	0	PMID:41341084
+1	M1593	KKFLKLIKGIKR	PMID:41341084	gt	174.0	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	amidated	>256 µg/mL	ATCC 700603	0	PMID:41341084
+1	M1599	KWKWPPRWPPWRPVWKVI	PMID:41341084	eq	26.21	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	amidated	64 µg/mL	ATCC 700603	0	PMID:41341084
+1	M1605	LFKVIFGIVKKKKLLPKFF	PMID:41341084	eq	13.96	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	amidated	32 µg/mL	ATCC 700603	0	PMID:41341084
+1	M1611	AVWRWLWKGSLAKGIIKFLK	PMID:41341084	eq	6.667	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	amidated	16 µg/mL	ATCC 700603	0	PMID:41341084
+1	M1615	AIPKRLRRFYLRAIARRL	PMID:41341084	eq	14.1	MIC	0	0	0	0	batch1_unaudited	clinical_isolate	pan-drug-resistant	amidated	32 µg/mL	PDR 418015	0	PMID:41341084
+1	M1616	AIPKRLRRFYLRAIARRL	PMID:41341084	eq	3.526	MIC	0	0	0	0	batch1_unaudited	clinical_isolate	extensively-drug-resistant	amidated	8 µg/mL	XDR 325016	0	PMID:41341084
+1	M1617	AIPKRLRRFYLRAIARRL	PMID:41341084	eq	7.052	MIC	0	0	0	0	batch1_unaudited	clinical_isolate	multidrug-resistant	amidated	16 µg/mL	MDR 327004	0	PMID:41341084
+1	M1621	RVLWIKRWIKRFFRP	PMID:41341084	eq	7.617	MIC	0	0	0	0	batch1_unaudited	clinical_isolate	pan-drug-resistant	amidated	16 µg/mL	PDR 418015	0	PMID:41341084
+1	M1622	RVLWIKRWIKRFFRP	PMID:41341084	eq	7.617	MIC	0	0	0	0	batch1_unaudited	clinical_isolate	extensively-drug-resistant	amidated	16 µg/mL	XDR 325016	0	PMID:41341084
+1	M1623	RVLWIKRWIKRFFRP	PMID:41341084	eq	7.617	MIC	0	0	0	0	batch1_unaudited	clinical_isolate	multidrug-resistant	amidated	16 µg/mL	MDR 327004	0	PMID:41341084
+1	M1627	KWKKWVRAIKKLV	PMID:41341084	eq	19.02	MIC	0	0	0	0	batch1_unaudited	clinical_isolate	pan-drug-resistant	amidated	32 µg/mL	PDR 418015	0	PMID:41341084
+1	M1628	KWKKWVRAIKKLV	PMID:41341084	eq	4.756	MIC	0	0	0	0	batch1_unaudited	clinical_isolate	extensively-drug-resistant	amidated	8 µg/mL	XDR 325016	0	PMID:41341084
+1	M1629	KWKKWVRAIKKLV	PMID:41341084	eq	9.512	MIC	0	0	0	0	batch1_unaudited	clinical_isolate	multidrug-resistant	amidated	16 µg/mL	MDR 327004	0	PMID:41341084
+1	M1633	KWRKVRAKFWRKWLAGLINT	PMID:41341084	eq	6.257	MIC	0	0	0	0	batch1_unaudited	clinical_isolate	pan-drug-resistant	amidated	16 µg/mL	PDR 418015	0	PMID:41341084
+1	M1634	KWRKVRAKFWRKWLAGLINT	PMID:41341084	eq	3.129	MIC	0	0	0	0	batch1_unaudited	clinical_isolate	extensively-drug-resistant	amidated	8 µg/mL	XDR 325016	0	PMID:41341084
+1	M1635	KWRKVRAKFWRKWLAGLINT	PMID:41341084	eq	6.257	MIC	0	0	0	0	batch1_unaudited	clinical_isolate	multidrug-resistant	amidated	16 µg/mL	MDR 327004	0	PMID:41341084
+1	M1639	GIKKFAKLLKYIAGKL	PMID:41341084	eq	8.937	MIC	0	0	0	0	batch1_unaudited	clinical_isolate	pan-drug-resistant	amidated	16 µg/mL	PDR 418015	0	PMID:41341084
+1	M1640	GIKKFAKLLKYIAGKL	PMID:41341084	eq	8.937	MIC	0	0	0	0	batch1_unaudited	clinical_isolate	extensively-drug-resistant	amidated	16 µg/mL	XDR 325016	0	PMID:41341084
+1	M1641	GIKKFAKLLKYIAGKL	PMID:41341084	eq	8.937	MIC	0	0	0	0	batch1_unaudited	clinical_isolate	multidrug-resistant	amidated	16 µg/mL	MDR 327004	0	PMID:41341084
+1	M3308	LPRRNRWSKIWKKVVTVFS	PMID:42977718	eq	1.629	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	amidated	3.91 µg/mL	ATCC 700603	0	PMID:42977718
+1	M3316	LPRRNRWSRIWRRVVTVFS	PMID:42977718	eq	1.574	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	amidated	3.91 µg/mL	ATCC 700603	0	PMID:42977718
+1	M3332	LPKKNKWSRIWRRVVTVFS	PMID:42977718	eq	0.8125	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	amidated	1.95 µg/mL	ATCC 700603	0	PMID:42977718
+1	M3340	LPHHNHWSHIWHHVVTVFS	PMID:42977718	gt	211.0	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	amidated	>500 µg/mL	ATCC 700603	0	PMID:42977718
+1	M3348	HLRRINKLLTRIGLYRHAFG	PMID:42977718	eq	1.606	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	amidated	3.91 µg/mL	ATCC 700603	0	PMID:42977718
+1	M3356	RLRRINRLLTRIGLYRRAFG	PMID:42977718	eq	0.78	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	amidated	1.95 µg/mL	ATCC 700603	0	PMID:42977718
+1	M3364	KLKKINKLLTKIGLYKKAFG	PMID:42977718	eq	13.56	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	amidated	31.25 µg/mL	ATCC 700603	0	PMID:42977718
+1	M3372	HLKKINRLLTKIGLYKHAFG	PMID:42977718	eq	1.664	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	amidated	3.91 µg/mL	ATCC 700603	0	PMID:42977718
+1	M3380	HLHHINHLLTHIGLYHHAFG	PMID:42977718	gt	211.3	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	amidated	>500 µg/mL	ATCC 700603	0	PMID:42977718
+1	M3388	NRFTARFRRTPWRLCLQFRQ	PMID:42977718	eq	11.78	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	amidated	31.25 µg/mL	ATCC 700603	0	PMID:42977718
+1	M3396	NKFTAKFKKTPWKLCLQFKQ	PMID:42977718	eq	12.58	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	amidated	31.25 µg/mL	ATCC 700603	0	PMID:42977718
+1	M3404	NHFTAHFHHTPWHLCLQFHQ	PMID:42977718	gt	197.0	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	amidated	>500 µg/mL	ATCC 700603	0	PMID:42977718
+1	M3771	FKCRRWQWRMKKLGA	PMID:42499550	eq	501.4	MIC50	0	1	0	0	batch1_unaudited	reference_collection	NR	free	1000.0 µg/mL	ATCC 4352	0	PMID:42499550
+1	M3805	GMFTNMLKGIGKLAGQAALGAVK	PMID:42650709	eq	8.0	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	amidated	8 µM	ATCC 43816	0	PMID:42650709
+1	M3806	GMFTNMLKGIGKLAGQAALGAVK	PMID:42650709	eq	8.0	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	amidated	8 µM	ATCC 1705	0	PMID:42650709
+1	M3807	GMFTNMLKGIGKLAGQAALGAVK	PMID:42650709	eq	4.0	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	amidated	4 µM	ATCC 2342	0	PMID:42650709
+1	M3823	GMFKNMLKGIGKLAGQAALGAVK	PMID:42650709	eq	2.0	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	amidated	2 µM	ATCC 43816	0	PMID:42650709
+1	M3824	GMFKNMLKGIGKLAGQAALGAVK	PMID:42650709	eq	2.0	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	amidated	2 µM	ATCC 1705	0	PMID:42650709
+1	M3825	GMFKNMLKGIGKLAGQAALGAVK	PMID:42650709	eq	2.0	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	amidated	2 µM	ATCC 2342	0	PMID:42650709
+1	M3841	GMFKKMLKGIGKLAGKAALGAVK	PMID:42650709	eq	1.0	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	amidated	1 µM	ATCC 43816	0	PMID:42650709
+1	M3842	GMFKKMLKGIGKLAGKAALGAVK	PMID:42650709	eq	1.0	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	amidated	1 µM	ATCC 1705	0	PMID:42650709
+1	M3843	GMFKKMLKGIGKLAGKAALGAVK	PMID:42650709	eq	1.0	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	amidated	1 µM	ATCC 2342	0	PMID:42650709
+1	M3863	KNKRKRRRRRRGGRRRR	PMID:42650718	eq	26.61	MIC	0	0	0	0	batch1_unaudited	clinical_isolate	NR	NR	62.5 mg/L	JIE2709	0	PMID:42650718
+1	M3864	KNKRKRRRRRRGGRRRR	PMID:42650718	eq	13.3	MIC	0	0	0	0	batch1_unaudited	clinical_isolate	NR	NR	31.25 mg/L	JIE2713	0	PMID:42650718
+1	M3865	KNKRKRRRRRRGGRRRR	PMID:42650718	eq	53.22	MIC	0	0	0	0	batch1_unaudited	clinical_isolate	NR	NR	125 mg/L	JIE4212	0	PMID:42650718
+1	M3873	FAKLLAKLAKKIL	PMID:42959921	eq	85.8	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	free	125 µg/mL	ATCC 700603	0	PMID:42959921
+1	M3879	FAKLLAKFAKKLA	PMID:42959921	eq	345.1	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	free	500 µg/mL	ATCC 700603	0	PMID:42959921
+1	M3885	FAKLLAKLAKKFA	PMID:42959921	eq	345.1	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	free	500 µg/mL	ATCC 700603	0	PMID:42959921
+1	M3891	FAKLLAKLAKKLF	PMID:42959921	eq	41.92	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	free	62.5 µg/mL	ATCC 700603	0	PMID:42959921
+1	M3897	FAKLLAKFAKKAL	PMID:42959921	eq	345.1	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	free	500 µg/mL	ATCC 700603	0	PMID:42959921
+1	M3961	KVVYKRLGIIRK	PMID:42427398	eq	101.9	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	amidated	150 µg/mL	ATCC 13883	0	PMID:42427398
+1	M3974	IKIIAPPE	PMID:41590729	eq	100.0	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	free	100 µM	ATCC 10031	0	PMID:41590729
+1	M3978	LRVAPEEHPV	PMID:41590729	gt	100.0	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	free	>100 µM	ATCC 10031	0	PMID:41590729
+1	M3982	DVGWALKPAK	PMID:41590729	gt	100.0	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	free	>100 µM	ATCC 10031	0	PMID:41590729
+1	M3986	IVTNWDDMEK	PMID:41590729	gt	100.0	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	free	>100 µM	ATCC 10031	0	PMID:41590729
+1	M3990	KLLSASPPL	PMID:41590729	eq	100.0	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	free	100 µM	ATCC 10031	0	PMID:41590729
+1	M3993	WRKWRKWRKWRK	PMID:41290594	eq	8.0	MIC	0	0	0	0	batch1_unaudited	reference_collection	ESBL	free	8 µM	ATCC 700603	0	PMID:41290594
+1	M4001	GILGKLWEGFKSIV	DOI:10.3389/fmicb.2025.1569719	eq	6.25	MIC	0	0	0	0	batch1_unaudited	NR	NR	amidated	6.25 µM	NR	0	DOI:10.3389/fmicb.2025.1569719
+1	M4008	IFGAIWKGISSLL	DOI:10.3389/fmicb.2025.1569719	eq	12.5	MIC	0	0	0	0	batch1_unaudited	NR	NR	amidated	12.5 µM	NR	0	DOI:10.3389/fmicb.2025.1569719
+1	M4015	FLSTIWNGIKSLL	DOI:10.3389/fmicb.2025.1569719	eq	25.0	MIC	0	0	0	0	batch1_unaudited	NR	NR	amidated	25 µM	NR	0	DOI:10.3389/fmicb.2025.1569719
+1	M4016	AIGSILGALAKGLPTLISWIKNR	PMID:40298508	eq	6.25	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	amidated	6.25 µM	ATCC 10031	0	PMID:40298508
+1	M4017	AIGSILGALAKGLPTLISWIKNR	PMID:40298508	eq	50.0	MIC	0	0	0	0	batch1_unaudited	clinical_isolate	KPC (class A)	amidated	50 µM	1711	0	PMID:40298508
+1	M4018	AIGSILGALAKGLPTLISWIKNR	PMID:40298508	eq	50.0	MIC	0	0	0	0	batch1_unaudited	clinical_isolate	KPC (class A)	amidated	50 µM	1745	0	PMID:40298508
+1	M4019	AIGSILGALAKGLPTLISWIKNR	PMID:40298508	eq	25.0	MIC	0	0	0	0	batch1_unaudited	clinical_isolate	VIM (class B)	amidated	25 µM	1746	0	PMID:40298508
+1	M4020	RIGVLLARLPKLFSLFKLMGKKV	PMID:40298508	eq	6.25	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	amidated	6.25 µM	ATCC 10031	0	PMID:40298508
+1	M4021	RIGVLLARLPKLFSLFKLMGKKV	PMID:40298508	eq	25.0	MIC	0	0	0	0	batch1_unaudited	clinical_isolate	KPC (class A)	amidated	25 µM	1711	0	PMID:40298508
+1	M4022	RIGVLLARLPKLFSLFKLMGKKV	PMID:40298508	eq	50.0	MIC	0	0	0	0	batch1_unaudited	clinical_isolate	KPC (class A)	amidated	50 µM	1745	0	PMID:40298508
+1	M4023	RIGVLLARLPKLFSLFKLMGKKV	PMID:40298508	eq	25.0	MIC	0	0	0	0	batch1_unaudited	clinical_isolate	VIM (class B)	amidated	25 µM	1746	0	PMID:40298508
+1	M4024	IFGAILPLALGALKNLIK	PMID:40298508	eq	6.25	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	amidated	6.25 µM	ATCC 10031	0	PMID:40298508
+1	M4025	IFGAILPLALGALKNLIK	PMID:40298508	eq	12.5	MIC	0	0	0	0	batch1_unaudited	clinical_isolate	KPC (class A)	amidated	12.5 µM	1711	0	PMID:40298508
+1	M4026	IFGAILPLALGALKNLIK	PMID:40298508	eq	50.0	MIC	0	0	0	0	batch1_unaudited	clinical_isolate	OXA-48 (class D)	amidated	50 µM	311	0	PMID:40298508
+1	M4027	IFGAILPLALGALKNLIK	PMID:40298508	eq	12.5	MIC	0	0	0	0	batch1_unaudited	clinical_isolate	KPC (class A)	amidated	12.5 µM	1745	0	PMID:40298508
+1	M4028	IFGAILPLALGALKNLIK	PMID:40298508	eq	12.5	MIC	0	0	0	0	batch1_unaudited	clinical_isolate	VIM (class B)	amidated	12.5 µM	1746	0	PMID:40298508
+1	M4068	WRIRRRWPRLPRPRWR	PMID:40563417	eq	2.0	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	free	2 µM	ATCC 700603	0	PMID:40563417
+1	M4069	WRIRRRWPRLPRPRWRPLPFPR	PMID:40563417	eq	2.0	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	free	2 µM	ATCC 700603	0	PMID:40563417
+1	M4070	WRIRRRWPRLPRPRWRPRFPPP	PMID:40563417	eq	2.0	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	free	2 µM	ATCC 700603	0	PMID:40563417
+1	M4071	WRIRRRWPRLPRPRWRPWFPPR	PMID:40563417	eq	2.0	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	free	2 µM	ATCC 700603	0	PMID:40563417
+1	M4110	YLIKRVKKKKKAVLQLILKFL	PMID:40274891	eq	8.0	MIC	0	0	0	0	batch1_unaudited	NR	NR	free	8 µM	NR	0	PMID:40274891
+1	M4116	RVKKKKKAVLQLILKFL	PMID:40274891	eq	16.0	MIC	0	0	0	0	batch1_unaudited	NR	NR	free	16 µM	NR	0	PMID:40274891
+1	M4122	VKKKKKAVLQLILKF	PMID:40274891	eq	4.0	MIC	0	0	0	0	batch1_unaudited	NR	NR	free	4 µM	NR	0	PMID:40274891
+1	M4128	MTDGRYLIKRVKKKKKAVLQLIL	PMID:40274891	gt	128.0	MIC	0	0	0	0	batch1_unaudited	NR	NR	free	128 µM	NR	0	PMID:40274891
+1	M4134	MTDGRYLIKRVKKKKKAVLQL	PMID:40274891	gt	128.0	MIC	0	0	0	0	batch1_unaudited	NR	NR	free	128 µM	NR	0	PMID:40274891
+1	M4140	LALLVVVKVLKYVV	PMID:40867999	eq	2.571	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	free	4 µg/mL	TISTR 1383	0	PMID:40867999
+1	M4150	GLFKIFKKSVKHACKKKK	PMID:42380318	gt	120.8	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	free	256 µg/mL	ATCC 13883	0	PMID:42380318
+1	M4154	GIKGALKSIHFAL	PMID:42380318	gt	189.0	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	free	256 µg/mL	ATCC 13883	0	PMID:42380318
+1	M4158	FFPIIARLAAKVIPSLVRAVTKKC	PMID:42380318	eq	48.44	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	free	128 µg/mL	ATCC 13883	0	PMID:42380318
+1	M4162	GWLNKIIKKAWRKFHEFSK	PMID:42380318	eq	3.31	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	free	8 µg/mL	ATCC 13883	0	PMID:42380318
+1	M4166	KIAKRIWKILLRRLFR	PMID:42380318	eq	7.58	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	free	16 µg/mL	ATCC 13883	0	PMID:42380318
+1	M4170	IKHWKKVWKHAKKVL	PMID:42380318	gt	132.7	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	free	256 µg/mL	ATCC 13883	0	PMID:42380318
+1	M4174	WFIIWHWRKIPKK	PMID:42380318	gt	139.3	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	free	256 µg/mL	ATCC 13883	0	PMID:42380318
+1	M4178	ATFKRCRRWKKALHACRR	PMID:42380318	gt	111.9	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	free	256 µg/mL	ATCC 13883	0	PMID:42380318
+1	M4181	FLFSLIRKAIGGLISAFK	PMID:39959037	gt	129.3	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	amidated	256 µg/mL	ATCC BAA-1705	0	PMID:39959037
+1	M4187	FLFSLIKKAIGGLISAFK	PMID:39959037	gt	65.56	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	amidated	128 µg/mL	ATCC BAA-1705	0	PMID:39959037
+1	M4193	FLFSLIRKAIGGLWSAFK	PMID:39959037	eq	62.33	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	amidated	128 µg/mL	ATCC BAA-1705	0	PMID:39959037
+1	M4199	MKKIFRVIFKKILKRLIV	PMID:41184786	eq	7.036	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	free	16 µg/mL	ATCC 700603	0	PMID:41184786
+1	M4203	RRRRRISFLGSKVVVLLKR	PMID:40584331	eq	4.0	不明	1	0	0	0	batch1_unaudited	reference_collection	NR	amidated	4 µM	ESKAPE reference	0	PMID:40584331
+1	M4204	ISFLGSKVVVLLKRRRRRRR	PMID:40584331	eq	16.0	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	amidated	16 µM	ESKAPE reference	0	PMID:40584331
+1	M4205	RKRKRKISFLGSKVVVLLKR	PMID:40584331	eq	8.0	不明	1	0	0	0	batch1_unaudited	reference_collection	NR	amidated	8 µM	ESKAPE reference	0	PMID:40584331
+1	M4206	ISFLGSKVVVLLKRRKRKRK	PMID:40584331	eq	64.0	不明	1	0	0	0	batch1_unaudited	reference_collection	NR	amidated	64 µM	ESKAPE reference	0	PMID:40584331
+1	M4207	KKKKKKISFLGSKVVVLLKR	PMID:40584331	eq	8.0	不明	1	0	0	0	batch1_unaudited	reference_collection	NR	amidated	8 µM	ESKAPE reference	0	PMID:40584331
+1	M4208	RRRISFLGSKVVVLLKRRRR	PMID:40584331	eq	16.0	不明	1	0	0	0	batch1_unaudited	reference_collection	NR	amidated	16 µM	ESKAPE reference	0	PMID:40584331
+1	M4209	RRRRRRISFLGSKVVVLLKRRRRR	PMID:40584331	eq	8.0	不明	1	0	0	0	batch1_unaudited	reference_collection	NR	amidated	8 µM	ESKAPE reference	0	PMID:40584331
+1	M4210	RRRRRRISFLGSKKKKLLKR	PMID:40584331	eq	128.0	不明	1	0	0	0	batch1_unaudited	reference_collection	NR	amidated	128 µM	ESKAPE reference	0	PMID:40584331
+1	M4211	RRRRRRISFLGSKKKKKLLKR	PMID:40584331	eq	128.0	不明	1	0	0	0	batch1_unaudited	reference_collection	NR	amidated	128 µM	ESKAPE reference	0	PMID:40584331
+1	M4212	RRRISFLGSKVVVRRKR	PMID:40584331	eq	128.0	不明	1	0	0	0	batch1_unaudited	reference_collection	NR	amidated	128 µM	ESKAPE reference	0	PMID:40584331
+1	M4213	RRRRRRISFLGSKVVVLLKR	PMID:40584331	eq	16.0	不明	1	0	0	0	batch1_unaudited	reference_collection	NR	amidated	16 µM	ESKAPE reference	0	PMID:40584331
+1	M4214	RRRRRRAISGSLVTLFGY	PMID:40584331	eq	4.0	不明	1	0	0	0	batch1_unaudited	reference_collection	NR	amidated	4 µM	ESKAPE reference	0	PMID:40584331
+1	M4215	AISGSLVTLFGYRRRRRR	PMID:40584331	eq	128.0	不明	1	0	0	0	batch1_unaudited	reference_collection	NR	amidated	128 µM	ESKAPE reference	0	PMID:40584331
+1	M4216	RKRKRKAISGSLVTLFGY	PMID:40584331	eq	16.0	不明	1	0	0	0	batch1_unaudited	reference_collection	NR	amidated	16 µM	ESKAPE reference	0	PMID:40584331
+1	M4217	AISGSLVTLFGYRKRKRK	PMID:40584331	eq	128.0	不明	1	0	0	0	batch1_unaudited	reference_collection	NR	amidated	128 µM	ESKAPE reference	0	PMID:40584331
+1	M4218	KKKKKKAISGSLVTLFGY	PMID:40584331	eq	64.0	不明	1	0	0	0	batch1_unaudited	reference_collection	NR	amidated	64 µM	ESKAPE reference	0	PMID:40584331
+1	M4219	RRRAISGSLVTLFGYRRR	PMID:40584331	eq	32.0	不明	1	0	0	0	batch1_unaudited	reference_collection	NR	amidated	32 µM	ESKAPE reference	0	PMID:40584331
+1	M4220	RRRAISGSRRRLFGY	PMID:40584331	eq	128.0	不明	1	0	0	0	batch1_unaudited	reference_collection	NR	amidated	128 µM	ESKAPE reference	0	PMID:40584331
+1	M4221	RRRGSLVTRRRY	PMID:40584331	eq	128.0	不明	1	0	0	0	batch1_unaudited	reference_collection	NR	amidated	128 µM	ESKAPE reference	0	PMID:40584331
+1	M4222	RRRAISGSLVTLRRR	PMID:40584331	eq	128.0	不明	1	0	0	0	batch1_unaudited	reference_collection	NR	amidated	128 µM	ESKAPE reference	0	PMID:40584331
+1	M4223	LKQLNRFKYKIIKIKRIIKL	PMID:41838520	gt	64.0	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	free	64 µM	ATCC 700603	0	PMID:41838520
+1	M4224	LKQLNRFKYKIIKIKRIIKL	PMID:41838520	eq	8.0	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	free	8 µM	ATCC 13883	0	PMID:41838520
+1	M4225	RRRRRRLQLLDAVLKYLK	PMID:42428866	eq	2.0	MIC	0	0	0	0	batch1_unaudited	NR	NR	amidated	2 µM	NR	0	PMID:42428866
+1	M4226	RRRRRRAQLLDAVLKYLK	PMID:42428866	eq	2.0	MIC	0	0	0	0	batch1_unaudited	NR	NR	amidated	2 µM	NR	0	PMID:42428866
+1	M4227	RRRRRRLALLDAVLKYLK	PMID:42428866	eq	2.0	MIC	0	0	0	0	batch1_unaudited	NR	NR	amidated	2 µM	NR	0	PMID:42428866
+1	M4228	RRRRRRLQALDAVLKYLK	PMID:42428866	eq	4.0	MIC	0	0	0	0	batch1_unaudited	NR	NR	amidated	4 µM	NR	0	PMID:42428866
+1	M4229	RRRRRRLQLADAVLKYLK	PMID:42428866	eq	2.0	MIC	0	0	0	0	batch1_unaudited	NR	NR	amidated	2 µM	NR	0	PMID:42428866
+1	M4230	RRRRRRLQLLAAVLKYLK	PMID:42428866	eq	2.0	MIC	0	0	0	0	batch1_unaudited	NR	NR	amidated	2 µM	NR	0	PMID:42428866
+1	M4231	RRRRRRLQLLDAALKYLK	PMID:42428866	eq	2.0	MIC	0	0	0	0	batch1_unaudited	NR	NR	amidated	2 µM	NR	0	PMID:42428866
+1	M4232	RRRRRRLQLLDAVAKYLK	PMID:42428866	eq	4.0	MIC	0	0	0	0	batch1_unaudited	NR	NR	amidated	4 µM	NR	0	PMID:42428866
+1	M4233	RRRRRRLQLLDAVLAYLK	PMID:42428866	eq	2.0	MIC	0	0	0	0	batch1_unaudited	NR	NR	amidated	2 µM	NR	0	PMID:42428866
+1	M4234	RRRRRRLQLLDAVLKALK	PMID:42428866	eq	8.0	MIC	0	0	0	0	batch1_unaudited	NR	NR	amidated	8 µM	NR	0	PMID:42428866
+1	M4235	RRRRRRLQLADAVLKYAK	PMID:42428866	eq	128.0	MIC	0	0	0	0	batch1_unaudited	NR	NR	amidated	128 µM	NR	0	PMID:42428866
+1	M4236	RRRRRRLQLADAVLKYSK	PMID:42428866	eq	128.0	MIC	0	0	0	0	batch1_unaudited	NR	NR	amidated	128 µM	NR	0	PMID:42428866
+1	M4237	RRRRRRLQLSDAVLKYAK	PMID:42428866	eq	128.0	MIC	0	0	0	0	batch1_unaudited	NR	NR	amidated	128 µM	NR	0	PMID:42428866
+1	M4238	RRRRRRLQLSDAVLKYSK	PMID:42428866	eq	128.0	MIC	0	0	0	0	batch1_unaudited	NR	NR	amidated	128 µM	NR	0	PMID:42428866
+1	M4239	RRRRRRLQLSDAVLKYLK	PMID:42428866	eq	16.0	MIC	0	0	0	0	batch1_unaudited	NR	NR	amidated	16 µM	NR	0	PMID:42428866
+1	M4240	RRRRRRLQLLDAVLKYSK	PMID:42428866	eq	16.0	MIC	0	0	0	0	batch1_unaudited	NR	NR	amidated	16 µM	NR	0	PMID:42428866
+1	M4241	KKKKKKLQLADAVLKYLK	PMID:42428866	eq	16.0	MIC	0	0	0	0	batch1_unaudited	NR	NR	amidated	16 µM	NR	0	PMID:42428866
+1	M4242	KKKKKKLQLLDAVLKYAK	PMID:42428866	eq	64.0	MIC	0	0	0	0	batch1_unaudited	NR	NR	amidated	64 µM	NR	0	PMID:42428866
+1	M4243	RRRRVIILRRRRLISFSAY	PMID:40584331	eq	16.0	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	amidated	16 µM	ESKAPE reference	0	PMID:40584331
+1	M4244	RRRRVIILIVLRRRRFSAY	PMID:40584331	eq	8.0	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	amidated	8 µM	ESKAPE reference	0	PMID:40584331
+1	M4245	SSRLRRRRIVLRRRRFSAY	PMID:40584331	eq	128.0	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	amidated	128 µM	ESKAPE reference	0	PMID:40584331
+1	M4246	SSRLRRRRIVLLLISRRRR	PMID:40584331	eq	4.0	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	amidated	4 µM	ESKAPE reference	0	PMID:40584331
+1	M4247	SSRLVIILRRRRLISRRRR	PMID:40584331	eq	8.0	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	amidated	8 µM	ESKAPE reference	0	PMID:40584331
+1	M4248	RSRRRIIRIVLRLIRRSAR	PMID:40584331	eq	4.0	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	amidated	4 µM	ESKAPE reference	0	PMID:40584331
+1	M4249	RRRRILIRRVLRLRSSAY	PMID:40584331	eq	128.0	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	amidated	128 µM	ESKAPE reference	0	PMID:40584331
+1	M4250	RRRRILIKKVLKLKSSAY	PMID:40584331	eq	128.0	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	amidated	128 µM	ESKAPE reference	0	PMID:40584331
+1	M4251	RRRRVIILISLRRRRFSAY	PMID:40584331	eq	2.0	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	amidated	2 µM	ESKAPE reference	0	PMID:40584331
+1	M4252	KKKKVIILISLKKKKFSAY	PMID:40584331	eq	8.0	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	amidated	8 µM	ESKAPE reference	0	PMID:40584331
+1	M4253	SSRLKKKKIVLLLISKKKK	PMID:40584331	eq	64.0	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	amidated	64 µM	ESKAPE reference	0	PMID:40584331
+1	M4254	SSRLVIILKKKKLISKKKK	PMID:40584331	eq	128.0	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	amidated	128 µM	ESKAPE reference	0	PMID:40584331
+1	M4265	GARQLVRRIVPVVLGALSRL	PMID:41480105	eq	6.0	MIC	0	0	0	0	batch1_unaudited	clinical_isolate	MDR	free	6 µM	KP1 (302404)	0	PMID:41480105
+1	M4380	FLFSLIKKAIGGLISAFK	PMID:39959037	gt	65.56	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	amidated	128 µg/mL	ATCC BAA-1705	0	PMID:39959037
+1	M4386	FLFSLIRKAIGGLWSAFK	PMID:39959037	eq	62.33	MIC	0	0	0	0	batch1_unaudited	reference_collection	NR	amidated	128 µg/mL	ATCC BAA-1705	0	PMID:39959037
+1	Q008	FFGHLLRGIVSVGKHIHGLITG	PMID:39171261	gt	13.57	MIC	0	1	0	0	batch1_unaudited	NR	NR	NR	>32 µg/mL	10 clinical isolates pooled (5 R / 5 S; blaKPC etc.), per-strain values NOT given	0	PMID:39171261
+1	Q009	WFFGKLLRGIVKVGKKIKGLIT	PMID:39171261	eq	12.15	MIC	0	1	0	0	batch1_unaudited	NR	NR	NR	30.4 µg/mL	10 clinical isolates pooled (5 R / 5 S; blaKPC etc.), per-strain values NOT given	0	PMID:39171261
+1	Q010	WFFGKLLRGIVSVGKKIKGLIT	PMID:39171261	eq	13.0	MIC	0	1	0	0	batch1_unaudited	NR	NR	NR	32.0 µg/mL	10 clinical isolates pooled (5 R / 5 S; blaKPC etc.), per-strain values NOT given	0	PMID:39171261
+1	Q011	KRFKKFWKK	PMID:39998408	gt	395.2	MIC	0	0	0	0	batch1_unaudited	NR	NR	NR	512 µg/mL	ATCC 700603	0	PMID:39998408
+1	Q012	KRFKKFWKK	PMID:39998408	gt	395.2	MIC	0	0	0	0	batch1_unaudited	NR	NR	NR	512 µg/mL	Clinical K. pneumoniae 1 (minocycline sensitive)	0	PMID:39998408
+1	Q013	KRFKKFWKK	PMID:39998408	gt	395.2	MIC	0	0	0	0	batch1_unaudited	NR	NR	NR	512 µg/mL	Clinical K. pneumoniae 2 (minocycline mediated)	0	PMID:39998408
+1	Q014	KRFKKFWKK	PMID:39998408	gt	395.2	MIC	0	0	0	0	batch1_unaudited	NR	NR	NR	512 µg/mL	Clinical K. pneumoniae 3 (minocycline resistance)	0	PMID:39998408
+2	R3-M0175	AALKGCWTKSIPPRPCF	PMID:41594688	gt	512.0	MIC	0	0	0	0	audit_OK	reference_collection	NR	amidated	>512 μM	K. pneumoniae (ATCC CRM 43861)	0	PMID:41594688
+2	R3-M0179	AALKGCWTKSIPPRPCF	PMID:42650823	gt	512.0	MIC	0	0	0	0	audit_OK	reference_collection	NR	amidated	>512 μM	K. pneumoniae (ATCC CRM 43861)	0	PMID:42650823
+2	R3-M0874	AALKGCWTKSIPPRPCF	PMID:42072633	gt	512.0	MIC	0	0	0	0	audit_OK	reference_collection	NR	amidated	>512 μM	K. pneumoniae (ATCC CRM 43861)	0	PMID:42072633
+2	R3-M0180	AALKGCWTKSIPPRPCK	PMID:42650823	eq	128.0	MIC	0	0	0	0	audit_OK	reference_collection	NR	amidated	128 μM	K. pneumoniae (ATCC CRM 43861)	0	PMID:42650823
+2	R3-M0181	AALKGCWTKSKPPKPCK	PMID:42650823	eq	32.0	MIC	0	0	0	0	audit_OK	reference_collection	NR	amidated	32 μM	K. pneumoniae (ATCC CRM 43861)	0	PMID:42650823
+2	R3-M1089	AAWRRWWRRA	PMID:36574364	gt	70.73853720910722	MIC	0	0	0	0	unaudited	reference_collection	NR	amidated	>100 (>70.74) μg/mL	K. pneumoniae (ATCCBAA-1705)	0	PMID:36574364
+2	R3-M0661	AILFLSLGAIKKG	PMID:37809653	eq	117.0	MIC	0	0	0	0	audit_EXCLUDE_DS_ERR_COLUMN	reference_collection	NR	NR	0.117 mM	K. pneumoniae	1	PMID:37809653
+2	R3-M0137	AKQGFVIYRVRVRRGNRK	PMID:40676915	eq	25.0	MIC	0	0	0	0	audit_OK	reference_collection	NR	amidated	25 μM	Klebsiella pneumoniae ATCC 700603	0	PMID:40676915
+2	R3-M0176	ALKRALKRCWTKSIPPRPCF	PMID:41594688	eq	32.0	MIC	0	0	0	0	audit_OK	reference_collection	NR	amidated	32 μM	K. pneumoniae (ATCC CRM 43861)	0	PMID:41594688
+2	R3-M0182	ALKRALKRCWTKSKPPKPCK	PMID:42650823	eq	128.0	MIC	0	0	0	0	audit_OK	reference_collection	NR	amidated	128 μM	K. pneumoniae (ATCC CRM 43861)	0	PMID:42650823
+2	R3-M0655	ALWKDILKNAGKAALNEINQL	PMID:40556116	gt	220.33630981006533	MIC	0	0	0	0	audit_OK	reference_collection	NR	NR	>512 μg/mL	K. pneumoniae ATCCC700603	0	PMID:40556116
+2	R3-M0658	ALWKDILKNAGKAALNEINQL	PMID:40556116	gt	440.67261962013066	MIC	0	0	0	0	audit_OK	reference_collection	NR	NR	>1024 μg/mL	K. pneumoniae ATCC BAA-1705	0	PMID:40556116
+2	R3-M0656	ALWKRLLKRRGKAALNEINQL	PMID:40556116	gt	205.45649101661556	MIC	0	0	0	0	audit_OK	reference_collection	NR	NR	>512 μg/mL	K. pneumoniae ATCCC700603	0	PMID:40556116
+2	R3-M0659	ALWKRLLKRRGKAALNEINQL	PMID:40556116	gt	205.45649101661556	MIC	0	0	0	0	audit_OK	reference_collection	NR	NR	>512 μg/mL	K. pneumoniae ATCC BAA-1705	0	PMID:40556116
+2	R3-M0657	ALWKRLLKRRGKIILNERLRL	PMID:40556116	eq	48.36917470284605	MIC	0	0	0	0	audit_OK	reference_collection	NR	NR	128 μg/mL	K. pneumoniae ATCCC700603	0	PMID:40556116
+2	R3-M0660	ALWKRLLKRRGKIILNERLRL	PMID:40556116	eq	193.4766988113842	MIC	0	0	0	0	audit_OK	reference_collection	NR	NR	512 μg/mL	K. pneumoniae ATCC BAA-1705	0	PMID:40556116
+2	R3-M0511	AVKRAVKRFKVHFRCKAAFC	PMID:38794259	eq	32.0	MIC	0	0	0	0	audit_OK	reference_collection	NR	NR	32 μM	K. pneumoniae (ATCC CRM 43861)	0	PMID:38794259
+2	R3-M0512	AVNIPFKVHFKVHFRCKAAFC	PMID:38794259	eq	16.0	MIC	0	0	0	0	audit_OK	reference_collection	NR	NR	16 μM	K. pneumoniae (ATCC CRM 43861)	0	PMID:38794259
+2	R3-M0508	AVNIPFKVHFRCKAAFC	PMID:38794259	eq	64.0	MIC	0	0	0	0	audit_OK	reference_collection	NR	NR	64 μM	K. pneumoniae (ATCC CRM 43861)	0	PMID:38794259
+2	R3-M0666	FALSILGALGIKK	PMID:37809653	eq	939.0	MIC	0	0	0	0	audit_EXCLUDE_DS_ERR_COLUMN	reference_collection	NR	NR	0.939 mM	K. pneumoniae	1	PMID:37809653
+2	R3-M0099	FFPIVAGVAAHVLHHIFCTISKKC	PMID:40458657	eq	32.0	MIC/MBC混写	1	0	0	0	unaudited	reference_collection	NR	NR	32 µM	K. pneumoniae 43816	0	PMID:40458657
+2	R3-M0095	FFPIVAGVAAKVLKKIFCTISKKC	PMID:40458657	eq	8.0	MIC/MBC混写	1	0	0	0	unaudited	reference_collection	NR	NR	8 µM	K. pneumoniae 43816	0	PMID:40458657
+2	R3-M0346	FFPIVAGVAAKVLKKIFCTISKKC	PMID:39345903	eq	8.0	MIC/MBC混写	1	0	0	0	unaudited	reference_collection	NR	NR	8 µM	K. pneumoniae 43,816	0	PMID:39345903
+2	R3-M0096	FFPIVAGVAAKVLKKIFCTISRRC	PMID:40458657	eq	8.0	MIC/MBC混写	1	0	0	0	unaudited	reference_collection	NR	NR	8 µM	K. pneumoniae 43816	0	PMID:40458657
+2	R3-M0097	FFPIVAGVAARVLRRIFCTISRRC	PMID:40458657	eq	16.0	MIC/MBC混写	1	0	0	0	unaudited	reference_collection	NR	NR	16 µM	K. pneumoniae 43816	0	PMID:40458657
+2	R3-M0350	FFPKVAGVAAKVAKKAFCTISKKC	PMID:39345903	eq	16.0	MIC/MBC混写	1	0	0	0	unaudited	reference_collection	NR	NR	16 µM	K. pneumoniae 43,816	0	PMID:39345903
+2	R3-M0348	FFPKVAGVAAKVAKKIFCTISKKC	PMID:39345903	eq	8.0	MIC/MBC混写	1	0	0	0	unaudited	reference_collection	NR	NR	8 µM	K. pneumoniae 43,816	0	PMID:39345903
+2	R3-M0352	FFPKVAGVAAKVKKFCTISKKC	PMID:39345903	gt	128.0	MIC	0	0	0	0	unaudited	reference_collection	NR	NR	>128 µM	K. pneumoniae 43,816	0	PMID:39345903
+2	R3-M0349	FFPKVAGVAAKVLKKAFCTISKKC	PMID:39345903	eq	8.0	MIC/MBC混写	1	0	0	0	unaudited	reference_collection	NR	NR	8 µM	K. pneumoniae 43,816	0	PMID:39345903
+2	R3-M0351	FFPKVAGVAAKVLKKFCTISKKC	PMID:39345903	eq	4.0	MIC/MBC混写	1	0	0	0	unaudited	reference_collection	NR	NR	4 µM	K. pneumoniae 43,816	0	PMID:39345903
+2	R3-M0098	FFPKVAGVAAKVLKKIFCTISKKC	PMID:40458657	eq	8.0	MIC/MBC混写	1	0	0	0	unaudited	reference_collection	NR	NR	8 µM	K. pneumoniae 43816	0	PMID:40458657
+2	R3-M0347	FFPKVAGVAAKVLKKIFCTISKKC	PMID:39345903	eq	8.0	MIC/MBC混写	1	0	0	0	unaudited	reference_collection	NR	NR	8 µM	K. pneumoniae 43,816	0	PMID:39345903
+2	R3-M0728	FFRFFRRGGRRFFRFF	PMID:32046328	eq	16.0	MIC	0	0	0	0	audit_OK	reference_collection	NR	amidated	16 µM	Klebsiella pneumonia CMCC46117	0	PMID:32046328
+2	R3-M0088	FIKAVLKVLKW	PMID:无	eq	23.79625173340821	MIC	0	0	0	0	audit_OK	reference_collection	NR	NR	32 µg/mL	K. pneumoniae ATCC 700603	0	PMID:无
+2	R3-M0139	FKRVWNYFQRVLVKK	PMID:40676915	eq	25.0	MIC	0	0	0	0	audit_OK	reference_collection	NR	amidated	25 μM	Klebsiella pneumoniae ATCC 700603	0	PMID:40676915
+2	R3-M0140	FKRVWNYFQRVLVKKY	PMID:40676915	eq	12.5	MIC	0	0	0	0	audit_OK	reference_collection	NR	amidated	12.5 μM	Klebsiella pneumoniae ATCC 700603	0	PMID:40676915
+2	R3-M0138	FKRVWNYFQRVLVKKYA	PMID:40676915	eq	12.5	MIC	0	0	0	0	audit_OK	reference_collection	NR	amidated	12.5 μM	Klebsiella pneumoniae ATCC 700603	0	PMID:40676915
+2	R3-M1208	FLGSLFSIGSKLLPGVFKLFSRKKQ	PMID:37760701	eq	2.23341071654784	MIC	0	0	0	0	unaudited	reference_collection	NR	NR	6.25 µg/mL	K. pneumoniae ATCC BAA 1705	0	PMID:37760701
+2	R3-M0910	FLGTVLKVAAKVLPAALCQIFKKC	PMID:38074470	eq	32.0	MIC	0	0	0	0	unaudited	reference_collection	NR	NR	32/32 μM	K. pneumoniae ATCC 43816	0	PMID:38074470
+2	R3-M0911	FLGTVLKVLAKVLPAALCQIFKKC	PMID:38074470	eq	16.0	MIC	0	0	0	0	unaudited	reference_collection	NR	NR	16/16 μM	K. pneumoniae ATCC 43816	0	PMID:38074470
+2	R3-M0912	FLGTVLRVAARVLPAALCQIFRRC	PMID:38074470	eq	32.0	MIC	0	0	0	0	unaudited	reference_collection	NR	NR	32/32 μM	K. pneumoniae ATCC 43816	0	PMID:38074470
+2	R3-M0662	FLIKSLAGAKGIL	PMID:37809653	gt	1879.0	MIC	0	0	0	0	audit_EXCLUDE_DS_ERR_COLUMN	reference_collection	NR	NR	>1.879 mM	K. pneumoniae	1	PMID:37809653
+2	R3-M0672	FLPKIIGKLSSKLPKIF	PMID:35740884	eq	4.0	MIC	0	0	0	0	audit_EXCLUDE_DS_ERR_COLUMN	reference_collection	NR	amidated	4 μM	K. pneumoniae (ATCC 43816)	1	PMID:35740884
+2	R3-M0677	FLPKIIGKLSSKLPKIF	PMID:35740884	eq	8.0	MIC	0	0	0	0	audit_EXCLUDE_DS_ERR_COLUMN	reference_collection	NR	amidated	8 μM	K. pneumoniae (ATCC BAA-1705)	1	PMID:35740884
+2	R3-M0704	FLPKILRKIVRALAKVGIKVA	PMID:36984752	eq	4.0	MIC	0	0	0	0	audit_OK	reference_collection	NR	amidated	4 µM	Klebsiella pneumoniae ATCC 13883	0	PMID:36984752
+2	R3-M0640	FLPLIASLAGNVVPKIFCKITKRC	PMID:34564615	eq	64.0	MIC	0	0	0	0	audit_OK	reference_collection	NR	NR	64 µM	Klebsiella pneumonia(K. pneumoniae) (ATCC 43816)	0	PMID:34564615
+2	R3-M0435	FLPLLAGLAASFLPTIFCKISRKC	PMID:38611812	gt	38.310398047334324	MIC	0	0	0	0	unaudited	reference_collection	NR	NR	>100 μg/mL	K. pneumoniae ATCC700603	0	PMID:38611812
+2	R3-M0639	FPLIASLAGNVVPKIFCKITKRC	PMID:34564615	eq	64.0	MIC	0	0	0	0	audit_OK	reference_collection	NR	NR	64 µM	Klebsiella pneumonia(K. pneumoniae) (ATCC 43816)	0	PMID:34564615
+2	R3-M0142	FSLKYWIRYKRQGAARF	PMID:40676915	gt	100.0	MIC	0	0	0	0	audit_OK	reference_collection	NR	amidated	>100 μM	Klebsiella pneumoniae ATCC 700603	0	PMID:40676915
+2	R3-M0200	FWKKIKNSVKKRAKKFF	PMID:41474833	eq	22.89673667923957	MIC	0	0	0	0	unaudited	reference_collection	NR	NR	50 μg/mL	Klebsiella pneumoniae ATCC 700603	0	PMID:41474833
+2	R3-M0218	GFSSIFRGVAK	PMID:40594393	gt	128.0	MIC	0	0	0	0	audit_OK	reference_collection	NR	amidated	>128 µM	K. pneumoniae ATCC 43,816	0	PMID:40594393
+2	R3-M0217	GFSSIFRGVAKFASK	PMID:40594393	gt	128.0	MIC	0	0	0	0	audit_OK	reference_collection	NR	amidated	>128 µM	K. pneumoniae ATCC 43,816	0	PMID:40594393
+2	R3-M0216	GFSSIFRGVAKFASKGLGK	PMID:40594393	eq	128.0	MIC/MBC混写	1	0	0	0	unaudited	reference_collection	NR	amidated	128 µM	K. pneumoniae ATCC 43,816	0	PMID:40594393
+2	R3-M0215	GFSSIFRGVAKFASKGLGKDLAR	PMID:40594393	eq	128.0	MIC/MBC混写	1	0	0	0	unaudited	reference_collection	NR	amidated	128 µM	K. pneumoniae ATCC 43,816	0	PMID:40594393
+2	R3-M0314	GGHGIRRIIRKIIHIIKKGGC	PMID:36430622	gt	16.0	MIC	0	0	0	0	audit_OK	reference_collection	NR	amidated	>16 µM	K. pneumoniae 700603	0	PMID:36430622
+2	R3-M0313	GGHGIRRIIRKIIHIKK	PMID:36430622	eq	16.0	MIC	0	0	0	0	audit_OK	reference_collection	NR	amidated	16 µM	K. pneumoniae 700603	0	PMID:36430622
+2	R3-M0325	GGHRRWKIVVIRWRR	PMID:36430622	eq	2.0	MIC	0	0	0	0	audit_OK	reference_collection	NR	amidated	2 μM	K. pneumoniae 700603	0	PMID:36430622
+2	R3-M0070	GKLRRWIRKLFRKFKEKFAK	PMID:42922494	eq	16.0	MIC	0	0	0	0	audit_OK	reference_collection	NR	NR	16 μM	K. pneumoniae ATCC BAA-2342	0	PMID:42922494
+2	R3-M0597	GLFDIIKKIIKKIAESF	PMID:36830322	gt	128.0	MIC	0	0	0	0	audit_OK	reference_collection	NR	amidated	>128 μM	K. pneumoniae(ATCC 43816)	0	PMID:36830322
+2	R3-M0599	GLFDIIKKIIKKIIKKI	PMID:36830322	eq	8.0	MIC	0	0	0	0	audit_OK	reference_collection	NR	amidated	8 μM	K. pneumoniae(ATCC 43816)	0	PMID:36830322
+2	R3-M0598	GLFDIIKKIIKKIIKKIAESF	PMID:36830322	eq	16.0	MIC	0	0	0	0	audit_OK	reference_collection	NR	amidated	16 μM	K. pneumoniae(ATCC 43816)	0	PMID:36830322
+2	R3-M0601	GLFDIIKKLAKLAESF	PMID:36830322	eq	4.0	MIC	0	0	0	0	audit_OK	reference_collection	NR	amidated	4 μM	K. pneumoniae(ATCC 43816)	0	PMID:36830322
+2	R3-M0580	GLLRAVLAAGKKIVCGLSGRC	PMID:39061256	eq	32.0	MIC	0	0	0	0	audit_OK	reference_collection	NR	NR	32 µM	K. pneumoniae ATCC 43816	0	PMID:39061256
+2	R3-M0581	GLLRAVLRAGKKIVCGLSGRC	PMID:39061256	eq	32.0	MIC	0	0	0	0	audit_OK	reference_collection	NR	NR	32 µM	K. pneumoniae ATCC 43816	0	PMID:39061256
+2	R3-M0011	GLLSVLGSLKKIVPHVVPLIAEKL	PMID:41304836	eq	16.0	MIC/MBC混写	1	0	0	0	unaudited	reference_collection	NR	amidated	16 µM	K. pneumoniae (ATCC 43816)	0	PMID:41304836
+2	R3-M0012	GLLSVLGSLKKIVPHVVPLIAEKL	PMID:41304836	eq	8.0	MIC/MBC混写	1	0	0	0	unaudited	reference_collection	NR	amidated	8 µM	K. pneumoniae (ATCC BAA-2342)	0	PMID:41304836
+2	R3-M0013	GLLSVLGSLKKIVPHVVPLIAKKL	PMID:41304836	eq	8.0	MIC/MBC混写	1	0	0	0	unaudited	reference_collection	NR	amidated	8 µM	K. pneumoniae (ATCC 43816)	0	PMID:41304836
+2	R3-M0014	GLLSVLGSLKKIVPHVVPLIAKKL	PMID:41304836	eq	4.0	MIC/MBC混写	1	0	0	0	unaudited	reference_collection	NR	amidated	4 µM	K. pneumoniae (ATCC BAA-2342)	0	PMID:41304836
+2	R3-M0017	GLLSVLGSLKKIVPHVVPWIAKKL	PMID:41304836	eq	4.0	MIC/MBC混写	1	0	0	1	unaudited	reference_collection	NR	amidated	4 µM	K. pneumoniae (ATCC 43816)	1	PMID:41304836
+2	R3-M0018	GLLSVLGSLKKIVPHVVPWIAKKL	PMID:41304836	eq	4.0	MIC/MBC混写	1	0	0	1	unaudited	reference_collection	NR	amidated	4 µM	K. pneumoniae (ATCC BAA-2342)	1	PMID:41304836
+2	R3-M0035	GLLSVLGSLKKIVPKAVPKIAEKL	PMID:41304836	eq	64.0	MIC/MBC混写	1	0	0	0	unaudited	reference_collection	NR	amidated	64 µM	K. pneumoniae (ATCC 43816)	0	PMID:41304836
+2	R3-M0036	GLLSVLGSLKKIVPKAVPKIAEKL	PMID:41304836	gt	128.0	MIC	0	0	0	0	audit_OK	reference_collection	NR	amidated	>128 µM	K. pneumoniae (ATCC BAA-2342)	0	PMID:41304836
+2	R3-M0015	GLLSVLGSLKKWVPHVVPLIAKKL	PMID:41304836	eq	2.0	MIC/MBC混写	1	0	0	1	unaudited	reference_collection	NR	amidated	2 µM	K. pneumoniae (ATCC 43816)	1	PMID:41304836
+2	R3-M0016	GLLSVLGSLKKWVPHVVPLIAKKL	PMID:41304836	eq	8.0	MIC/MBC混写	1	0	0	1	unaudited	reference_collection	NR	amidated	8 µM	K. pneumoniae (ATCC BAA-2342)	1	PMID:41304836
+2	R3-M0021	GLLSVLGSLKLIVAHVVALIAEKL	PMID:41304836	gt	128.0	MIC	0	0	0	0	audit_OK	reference_collection	NR	amidated	>128 µM	K. pneumoniae (ATCC 43816)	0	PMID:41304836
+2	R3-M0022	GLLSVLGSLKLIVAHVVALIAEKL	PMID:41304836	gt	128.0	MIC	0	0	0	0	audit_OK	reference_collection	NR	amidated	>128 µM	K. pneumoniae (ATCC BAA-2342)	0	PMID:41304836
+2	R3-M0023	GLLSVLGSLKLIVPGGGPLIAEKL	PMID:41304836	gt	128.0	MIC	0	0	0	0	audit_OK	reference_collection	NR	amidated	>128 µM	K. pneumoniae (ATCC 43816)	0	PMID:41304836
+2	R3-M0024	GLLSVLGSLKLIVPGGGPLIAEKL	PMID:41304836	gt	128.0	MIC	0	0	0	0	audit_OK	reference_collection	NR	amidated	>128 µM	K. pneumoniae (ATCC BAA-2342)	0	PMID:41304836
+2	R3-M0031	GLLSVLGSLKLIVPHIIPLIAEKL	PMID:41304836	eq	16.0	MIC/MBC混写	1	0	0	0	unaudited	reference_collection	NR	amidated	16 µM	K. pneumoniae (ATCC 43816)	0	PMID:41304836
+2	R3-M0032	GLLSVLGSLKLIVPHIIPLIAEKL	PMID:41304836	eq	8.0	MIC/MBC混写	1	0	0	0	unaudited	reference_collection	NR	amidated	8 µM	K. pneumoniae (ATCC BAA-2342)	0	PMID:41304836
+2	R3-M0029	GLLSVLGSLKLIVPHLLPLIAEKL	PMID:41304836	eq	8.0	MIC/MBC混写	1	0	0	0	unaudited	reference_collection	NR	amidated	8 µM	K. pneumoniae (ATCC 43816)	0	PMID:41304836
+2	R3-M0030	GLLSVLGSLKLIVPHLLPLIAEKL	PMID:41304836	eq	8.0	MIC/MBC混写	1	0	0	0	unaudited	reference_collection	NR	amidated	8 µM	K. pneumoniae (ATCC BAA-2342)	0	PMID:41304836
+2	R3-M0009	GLLSVLGSLKLIVPHVVPLIAEKL	PMID:41304836	eq	16.0	MIC/MBC混写	1	0	0	0	unaudited	reference_collection	NR	amidated	16 µM	K. pneumoniae (ATCC 43816)	0	PMID:41304836
+2	R3-M0010	GLLSVLGSLKLIVPHVVPLIAEKL	PMID:41304836	eq	16.0	MIC/MBC混写	1	0	0	0	unaudited	reference_collection	NR	amidated	16 µM	K. pneumoniae (ATCC BAA-2342)	0	PMID:41304836
+2	R3-M0033	GLLSVLGSLKLIVPHWWPLIAEKL	PMID:41304836	gt	128.0	MIC	0	0	0	0	audit_OK	reference_collection	NR	amidated	>128 µM	K. pneumoniae (ATCC 43816)	0	PMID:41304836
+2	R3-M0034	GLLSVLGSLKLIVPHWWPLIAEKL	PMID:41304836	gt	128.0	MIC	0	0	0	0	audit_OK	reference_collection	NR	amidated	>128 µM	K. pneumoniae (ATCC BAA-2342)	0	PMID:41304836
+2	R3-M0027	GLLSVLGSLKLIVPKVVPLIAEKL	PMID:41304836	eq	16.0	MIC/MBC混写	1	0	0	0	unaudited	reference_collection	NR	amidated	16 µM	K. pneumoniae (ATCC 43816)	0	PMID:41304836
+2	R3-M0028	GLLSVLGSLKLIVPKVVPLIAEKL	PMID:41304836	eq	8.0	MIC/MBC混写	1	0	0	0	unaudited	reference_collection	NR	amidated	8 µM	K. pneumoniae (ATCC BAA-2342)	0	PMID:41304836
+2	R3-M0025	GLLSVLGSLKLIVPRVVPLIAEKL	PMID:41304836	eq	8.0	MIC/MBC混写	1	0	0	0	unaudited	reference_collection	NR	amidated	8 µM	K. pneumoniae (ATCC 43816)	0	PMID:41304836
+2	R3-M0026	GLLSVLGSLKLIVPRVVPLIAEKL	PMID:41304836	eq	8.0	MIC/MBC混写	1	0	0	0	unaudited	reference_collection	NR	amidated	8 µM	K. pneumoniae (ATCC BAA-2342)	0	PMID:41304836
+2	R3-M0019	GLLSVLKSLKKIVPHVVPKIAEKL	PMID:41304836	eq	4.0	MIC/MBC混写	1	0	0	0	unaudited	reference_collection	NR	amidated	4 µM	K. pneumoniae (ATCC 43816)	0	PMID:41304836
+2	R3-M0020	GLLSVLKSLKKIVPHVVPKIAEKL	PMID:41304836	eq	4.0	MIC/MBC混写	1	0	0	0	unaudited	reference_collection	NR	amidated	4 µM	K. pneumoniae (ATCC BAA-2342)	0	PMID:41304836
+2	R3-M1036	GLMDMLKKVGKVALTVAKSALLP	PMID:37508198	eq	15.6	MIC	0	0	0	0	unaudited	reference_collection	NR	NR	15.6 μM	K. pneumoniae (ATCC 49472)	0	PMID:37508198
+2	R3-M0523	GVIFNALKGVAK	PMID:34584638	gt	512.0	MIC	0	0	0	0	audit_EXCLUDE_DS_ERR_COLUMN	reference_collection	NR	amidated	>512 μM	K. pneumoniae	1	PMID:34584638
+2	R3-M0219	GWSSWWRGWAKWASKGWGK	PMID:40594393	gt	128.0	MIC	0	0	0	0	audit_OK	reference_collection	NR	amidated	>128 µM	K. pneumoniae ATCC 43,816	0	PMID:40594393
+2	R3-M0727	IIRIIRRGGRRIIRII	PMID:32046328	eq	32.0	MIC	0	0	0	0	audit_OK	reference_collection	NR	amidated	32 µM	Klebsiella pneumonia CMCC46117	0	PMID:32046328
+2	R3-M0510	IKFKVHFRCKAAFC	PMID:38794259	eq	64.0	MIC	0	0	0	0	audit_OK	reference_collection	NR	NR	64 μM	K. pneumoniae (ATCC CRM 43861)	0	PMID:38794259
+2	R3-M0336	ILGPVLGKVGSAGGGLLKKI	PMID:40301231	gt	512.0	MIC	0	0	0	0	audit_OK	reference_collection	NR	amidated	>512 μM	K. pneumoniae ATCC 43816	0	PMID:40301231
+2	R3-M0335	ILGPVLGKVGSALGGLLKKI	PMID:40301231	eq	32.0	MIC	0	0	0	0	audit_OK	reference_collection	NR	amidated	32 μM	K. pneumoniae ATCC 43816	0	PMID:40301231
+2	R3-M0338	ILGPVLGLKKSALGGLLKKI	PMID:40301231	eq	8.0	MIC	0	0	0	0	audit_OK	reference_collection	NR	amidated	8 μM	K. pneumoniae ATCC 43816	0	PMID:40301231
+2	R3-M0339	ILGPVLGLVGSALGGLL	PMID:40301231	gt	512.0	MIC	0	0	0	0	audit_OK	reference_collection	NR	NR	>512 μM	K. pneumoniae ATCC 43816	0	PMID:40301231
+2	R3-M0332	ILGPVLGLVGSALGGLLKKI	PMID:40301231	eq	8.0	MIC	0	0	0	0	audit_OK	reference_collection	NR	amidated	8 μM	K. pneumoniae ATCC 43816	0	PMID:40301231
+2	R3-M0334	ILGPVLGRVGSALGGLLKKI	PMID:40301231	eq	32.0	MIC	0	0	0	0	audit_OK	reference_collection	NR	amidated	32 μM	K. pneumoniae ATCC 43816	0	PMID:40301231
+2	R3-M0337	ILGPVLGRVGSALGRLLKKI	PMID:40301231	eq	8.0	MIC	0	0	0	0	audit_OK	reference_collection	NR	amidated	8 μM	K. pneumoniae ATCC 43816	0	PMID:40301231
+2	R3-M0333	ILGPVLKLVGSALGGLLKKI	PMID:40301231	eq	4.0	MIC	0	0	0	0	audit_OK	reference_collection	NR	amidated	4 μM	K. pneumoniae ATCC 43816	0	PMID:40301231
+2	R3-M0141	IRVWFIKVRKMKAIYHT	PMID:40676915	eq	25.0	MIC	0	0	0	0	audit_OK	reference_collection	NR	amidated	25 μM	Klebsiella pneumoniae ATCC 700603	0	PMID:40676915
+2	R3-M1005	KFRNWFSQHFKKFKQKLKNTFA	PMID:38247598	eq	2.7978140119561776	MIC	0	0	0	0	unaudited	reference_collection	NR	NR	8 μg/mL	K. pneumoniae BAA-1705	0	PMID:38247598
+2	R3-M0663	KGGAIKSLFLILA	PMID:37809653	gt	1879.0	MIC	0	0	0	0	audit_EXCLUDE_DS_ERR_COLUMN	reference_collection	NR	NR	>1.879 mM	K. pneumoniae	1	PMID:37809653
+2	R3-M0664	KGIKGALSILFAL	PMID:37809653	gt	1879.0	MIC	0	0	0	0	audit_EXCLUDE_DS_ERR_COLUMN	reference_collection	NR	NR	>1.879 mM	K. pneumoniae	1	PMID:37809653
+2	R3-M1196	KKALKLLKKPLKLLK	PMID:38124427	gt	80.0	MIC	0	0	0	0	audit_OK	reference_collection	NR	amidated	>80 μM	K. pneumoniae ATCC 700603	0	PMID:38124427
+2	R3-M0086	KKKKKKFLAFLASLAL	PMID:无	eq	4.0	MIC/MBC混写	1	0	0	0	unaudited	reference_collection	NR	amidated	4 μM	K. pneumoniae (ATCC 43816)	0	PMID:无
+2	R3-M0083	KKKKKKFLFLASLAL	PMID:无	eq	8.0	MIC/MBC混写	1	0	0	0	unaudited	reference_collection	NR	amidated	8 μM	K. pneumoniae (ATCC 43816)	0	PMID:无
+2	R3-M0084	KKKKKKFLPFLASLAL	PMID:无	eq	8.0	MIC/MBC混写	1	0	0	0	unaudited	reference_collection	NR	amidated	8 μM	K. pneumoniae (ATCC 43816)	0	PMID:无
+2	R3-M0085	KKKKKKFLPFLASLAL	PMID:无	eq	64.0	MIC/MBC混写	1	0	0	0	unaudited	reference_collection	NR	NR	64 μM	K. pneumoniae (ATCC 43816)	0	PMID:无
+2	R3-M0803	KKKLQLLDAVLKYLKKKK	PMID:42428866	eq	32.0	MIC	0	0	0	0	unaudited	reference_collection	NR	amidated	32 (6) μM	K. p.	0	PMID:42428866
+2	R3-M0799	KKKRRRLQLLDAVLKYLK	PMID:42428866	eq	4.0	MIC	0	0	0	0	unaudited	reference_collection	NR	amidated	4 (4) μM	K. p.	0	PMID:42428866
+2	R3-M1197	KKLAKLLKKPLKLLK	PMID:38124427	gt	80.0	MIC	0	0	0	0	audit_OK	reference_collection	NR	amidated	>80 μM	K. pneumoniae ATCC 700603	0	PMID:38124427
+2	R3-M1198	KKLLALLKKPLKLLK	PMID:38124427	eq	80.0	MIC	0	0	0	0	audit_OK	reference_collection	NR	amidated	80 μM	K. pneumoniae ATCC 700603	0	PMID:38124427
+2	R3-M1199	KKLLKALKKPLKLLK	PMID:38124427	gt	80.0	MIC	0	0	0	0	audit_OK	reference_collection	NR	amidated	>80 μM	K. pneumoniae ATCC 700603	0	PMID:38124427
+2	R3-M1200	KKLLKLAKKPLKLLK	PMID:38124427	gt	80.0	MIC	0	0	0	0	audit_OK	reference_collection	NR	amidated	>80 μM	K. pneumoniae ATCC 700603	0	PMID:38124427
+2	R3-M1201	KKLLKLLAKPLKLLK	PMID:38124427	gt	80.0	MIC	0	0	0	0	audit_OK	reference_collection	NR	amidated	>80 μM	K. pneumoniae ATCC 700603	0	PMID:38124427
+2	R3-M1202	KKLLKLLKAPLKLLK	PMID:38124427	gt	80.0	MIC	0	0	0	0	audit_OK	reference_collection	NR	amidated	>80 μM	K. pneumoniae ATCC 700603	0	PMID:38124427
+2	R3-M1203	KKLLKLLKKPAKLLK	PMID:38124427	gt	80.0	MIC	0	0	0	0	audit_OK	reference_collection	NR	amidated	>80 μM	K. pneumoniae ATCC 700603	0	PMID:38124427
+2	R3-M1204	KKLLKLLKKPLALLK	PMID:38124427	gt	80.0	MIC	0	0	0	0	audit_OK	reference_collection	NR	amidated	>80 μM	K. pneumoniae ATCC 700603	0	PMID:38124427
+2	R3-M1205	KKLLKLLKKPLKALK	PMID:38124427	gt	80.0	MIC	0	0	0	0	audit_OK	reference_collection	NR	amidated	>80 μM	K. pneumoniae ATCC 700603	0	PMID:38124427
+2	R3-M1206	KKLLKLLKKPLKLAK	PMID:38124427	gt	80.0	MIC	0	0	0	0	audit_OK	reference_collection	NR	amidated	>80 μM	K. pneumoniae ATCC 700603	0	PMID:38124427
+2	R3-M1207	KKLLKLLKKPLKLLA	PMID:38124427	gt	80.0	MIC	0	0	0	0	audit_OK	reference_collection	NR	amidated	>80 μM	K. pneumoniae ATCC 700603	0	PMID:38124427
+2	R3-M1192	KLLKLLKKPLKLLKKL	PMID:38124427	eq	40.0	MIC	0	0	0	0	audit_OK	reference_collection	NR	amidated	40 μM	K. pneumoniae ATCC 700603	0	PMID:38124427
+2	R3-M0065	KLWKLAKKALKALGKVL	PMID:42922494	eq	1.0	MIC	0	0	0	0	audit_OK	reference_collection	NR	NR	1 μM	K. pneumoniae ATCC BAA-2342	0	PMID:42922494
+2	R3-M1097	KWAKKWAKWWKK	PMID:36574364	gt	59.76980496395403	MIC	0	0	0	0	unaudited	reference_collection	NR	amidated	>100 (>59.77) μg/mL	K. pneumoniae (ATCCBAA-1705)	0	PMID:36574364
+2	R3-M1099	KWAKKWAKWWKK	PMID:36574364	eq	59.76980496395403	MIC	0	0	0	0	unaudited	reference_collection	NR	amidated	100 (58.30) μg/mL	K. pneumoniae (ATCCBAA-1705)	0	PMID:36574364
+2	R3-M1100	KWAKKWWKWWKK	PMID:36574364	eq	27.96076545391507	MIC	0	0	0	0	unaudited	reference_collection	NR	amidated	50 (27.96) μg/mL	K. pneumoniae (ATCCBAA-1705)	0	PMID:36574364
+2	R3-M0275	KWIKIWFIWRRIKWRK	PMID:39214978	eq	20.000501719070424	MIC	0	0	0	0	audit_OK	reference_collection	NR	NR	46.88 µg/ml	K. pneumoniae	0	PMID:39214978
+2	R3-M0274	KWIKIWFQWRRWKWKR	PMID:39214978	eq	12.849684635843843	MIC	0	0	0	0	audit_OK	reference_collection	NR	NR	31.25 µg/ml	K. pneumoniae	0	PMID:39214978
+2	R3-M0273	KWIKIWFQWRRWRWKK	PMID:39214978	eq	12.849684635843841	MIC	0	0	0	0	audit_OK	reference_collection	NR	NR	31.25 µg/ml	K. pneumoniae	0	PMID:39214978
+2	R3-M1102	KWIKKWIKWWKK	PMID:36574364	eq	14.226800697545729	MIC	0	0	0	0	unaudited	reference_collection	NR	amidated	25 (14.23) μg/mL	K. pneumoniae (ATCCBAA-1705)	0	PMID:36574364
+2	R3-M1104	KWIKKWIKWWKK	PMID:36574364	eq	14.226800697545729	MIC	0	0	0	0	unaudited	reference_collection	NR	amidated	25 (13.89) μg/mL	K. pneumoniae (ATCCBAA-1705)	0	PMID:36574364
+2	R3-M0706	KWLRRPWRRWR	PMID:37972089	eq	9.439205587018591	MIC	0	0	0	0	audit_OK	reference_collection	colistin-resistant	amidated	16 μg/mL	K. pneumoniae ATCC BAA-1706	0	PMID:37972089
+2	R3-M0708	KWLRRPWRRWR	PMID:37972089	gt	302.0545787845949	MIC	0	0	0	0	audit_OK	clinical_isolate	colistin-resistant	amidated	>512 μg/mL	KP-01	0	PMID:37972089
+2	R3-M0710	KWLRRPWRRWR	PMID:37972089	eq	75.51364469614873	MIC	0	0	0	0	audit_OK	clinical_isolate	colistin-resistant	amidated	128 μg/mL	KP-02	0	PMID:37972089
+2	R3-M0712	KWLRRPWRRWR	PMID:37972089	gt	302.0545787845949	MIC	0	0	0	0	audit_OK	clinical_isolate	colistin-resistant	amidated	>512 μg/mL	KP-03	0	PMID:37972089
+2	R3-M0714	KWLRRPWRRWR	PMID:37972089	gt	302.0545787845949	MIC	0	0	0	0	audit_OK	clinical_isolate	colistin-resistant	amidated	>512 μg/mL	KP-04	0	PMID:37972089
+2	R3-M0716	KWLRRPWRRWR	PMID:37972089	eq	151.02728939229746	MIC	0	0	0	0	audit_OK	clinical_isolate	colistin-resistant	amidated	256 μg/mL	KP-05	0	PMID:37972089
+2	R3-M0718	KWLRRPWRRWR	PMID:37972089	gt	302.0545787845949	MIC	0	0	0	0	audit_OK	clinical_isolate	colistin-resistant	amidated	>512 μg/mL	KP-06	0	PMID:37972089
+2	R3-M0720	KWLRRPWRRWR	PMID:37972089	gt	302.0545787845949	MIC	0	0	0	0	audit_OK	clinical_isolate	colistin-resistant	amidated	>512 μg/mL	KP-07	0	PMID:37972089
+2	R3-M0722	KWLRRPWRRWR	PMID:37972089	gt	302.0545787845949	MIC	0	0	0	0	audit_OK	clinical_isolate	colistin-resistant	amidated	>512 μg/mL	KP-08	0	PMID:37972089
+2	R3-M0724	KWLRRPWRRWR	PMID:37972089	gt	302.0545787845949	MIC	0	0	0	0	audit_OK	clinical_isolate	colistin-resistant	amidated	>512 μg/mL	KP-09	0	PMID:37972089
+2	R3-M0726	KWLRRPWRRWR	PMID:37972089	gt	302.0545787845949	MIC	0	0	0	0	audit_OK	clinical_isolate	colistin-resistant	amidated	>512 μg/mL	KP-10	0	PMID:37972089
+2	R3-M1063	LIGSLVRGILPLF	PMID:28756544	eq	91.63918445707792	MIC	0	0	0	0	audit_OK	reference_collection	NR	amidated	128 µg/mL	K. pneumoniae ATCC 700603	0	PMID:28756544
+2	R3-M0288	LKKLAKLALAF	PMID:38534674	eq	8.0	MIC	0	0	0	0	audit_OK	reference_collection	NR	NR	8 µM	K. pneumoniae	0	PMID:38534674
+2	R3-M1191	LKKLLKLLKKPLKLLK	PMID:38124427	eq	2.5	MIC	0	0	0	0	audit_OK	reference_collection	NR	amidated	2.5 μM	K. pneumoniae ATCC 700603	0	PMID:38124427
+2	R3-M1185	LKLLKKPLKLLK	PMID:38124427	gt	80.0	MIC	0	0	0	0	audit_OK	reference_collection	NR	amidated	>80 μM	K. pneumoniae ATCC 700603	0	PMID:38124427
+2	R3-M0807	LQLLDAVLKYLKGSGSGSRRRRRR	PMID:42428866	eq	128.0	MIC	0	0	0	0	unaudited	reference_collection	NR	amidated	128 (128) μM	K. p.	0	PMID:42428866
+2	R3-M0801	LQLLDAVLKYLKKKKKKK	PMID:42428866	eq	128.0	MIC	0	0	0	0	unaudited	reference_collection	NR	amidated	128 (128) μM	K. p.	0	PMID:42428866
+2	R3-M0798	LQLLDAVLKYLKRRRRRR	PMID:42428866	eq	8.0	MIC	0	0	0	0	unaudited	reference_collection	NR	amidated	8 (16) μM	K. p.	0	PMID:42428866
+2	R3-M0066	NKIKFINKYVKKVQLKKILVKS	PMID:42922494	gt	64.0	MIC	0	0	0	0	audit_OK	reference_collection	NR	NR	>64 μM	K. pneumoniae ATCC BAA-2342	0	PMID:42922494
+2	R3-M0067	NKIKSFLKIVRKLKLKRLILHS	PMID:42922494	eq	2.0	MIC	0	0	0	0	audit_OK	reference_collection	NR	NR	2 μM	K. pneumoniae ATCC BAA-2342	0	PMID:42922494
+2	R3-M0068	NKIRWINKYVKKLQLKRLLVKS	PMID:42922494	gt	64.0	MIC	0	0	0	0	audit_OK	reference_collection	NR	NR	>64 μM	K. pneumoniae ATCC BAA-2342	0	PMID:42922494
+2	R3-M0667	PQQYPEMNTRRNW	PMID:37809653	gt	1454.0	MIC	0	0	0	0	audit_EXCLUDE_DS_ERR_COLUMN	reference_collection	NR	NR	>1.454 mM	K. pneumoniae	1	PMID:37809653
+2	R3-M0507	QAIIHNEKVQAHGKKVL	PMID:37752188	gt	104.53398384134586	MIC	0	0	0	0	unaudited	reference_collection	NR	NR	>200 μg/mL	K. pneumoniae	0	PMID:37752188
+2	R3-M1090	RAARRWARWWR	PMID:36574364	gt	63.70059294422931	MIC	0	0	0	0	unaudited	reference_collection	NR	amidated	>100 (>63.70) μg/mL	K. pneumoniae (ATCCBAA-1705)	0	PMID:36574364
+2	R3-M1087	RAWRAWWRRA	PMID:36574364	gt	70.73853720910722	MIC	0	0	0	0	unaudited	reference_collection	NR	amidated	>100 (>70.74) μg/mL	K. pneumoniae (ATCCBAA-1705)	0	PMID:36574364
+2	R3-M1082	RAWRRAWRAW	PMID:36574364	gt	70.73853720910722	MIC	0	0	0	0	unaudited	reference_collection	NR	amidated	>100 (>70.74) μg/mL	K. pneumoniae (ATCCBAA-1705)	0	PMID:36574364
+2	R3-M1085	RAWRRWARAW	PMID:36574364	gt	70.73853720910722	MIC	0	0	0	0	unaudited	reference_collection	NR	amidated	>100 (>70.74) μg/mL	K. pneumoniae (ATCCBAA-1705)	0	PMID:36574364
+2	R3-M1088	RAWRRWWARA	PMID:36574364	gt	70.73853720910722	MIC	0	0	0	0	unaudited	reference_collection	NR	amidated	>100 (>70.74) μg/mL	K. pneumoniae (ATCCBAA-1705)	0	PMID:36574364
+2	R3-M1083	RAWRRWWRAA	PMID:36574364	gt	70.73853720910722	MIC	0	0	0	0	unaudited	reference_collection	NR	amidated	>100 (>70.74) μg/mL	K. pneumoniae (ATCCBAA-1705)	0	PMID:36574364
+2	R3-M0875	RKKRRQRRRCWTKSIPPRPCK	PMID:42072633	gt	512.0	MIC	0	0	0	0	audit_EXCLUDE_DS_ERR_COLUMN	reference_collection	NR	amidated	>512 μM	K. pneumoniae (ATCC CRM 43861)	1	PMID:42072633
+2	R3-M0643	RKWLRKIRRWRK	PMID:38435443	gt	140.27446550799584	MIC	0	0	0	0	unaudited	reference_collection	NR	NR	≥250 μg.mL^-1	Klebsiella pneumonia	0	PMID:38435443
+2	R3-M0270	RQIKIWFIWRKWRWKK	PMID:39214978	eq	9.936782309644803	MIC	0	0	0	0	audit_OK	reference_collection	NR	NR	23.44 µg/ml	K. pneumoniae	0	PMID:39214978
+2	R3-M0253	RQIKIWFQNKKWKWKK	PMID:39214978	eq	445.28601522272584	MIC	0	0	0	0	audit_OK	reference_collection	NR	NR	1000.00 µg/ml	K. pneumoniae	0	PMID:39214978
+2	R3-M0261	RQIKIWFQNKRWKWKK	PMID:39214978	eq	219.8999806927817	MIC	0	0	0	0	audit_OK	reference_collection	NR	NR	500.00 µg/ml	K. pneumoniae	0	PMID:39214978
+2	R3-M0260	RQIKIWFQNRKWKWKK	PMID:39214978	eq	219.8999806927817	MIC	0	0	0	0	audit_OK	reference_collection	NR	NR	500.00 µg/ml	K. pneumoniae	0	PMID:39214978
+2	R3-M0250	RQIKIWFQNRRMKWKK	PMID:39214978	eq	445.0865956029538	MIC	0	0	0	0	audit_OK	reference_collection	NR	NR	1000.00 µg/ml	K. pneumoniae	0	PMID:39214978
+2	R3-M0262	RQIKIWFQNRRWKWKK	PMID:39214978	eq	217.22372096935302	MIC	0	0	0	0	audit_OK	reference_collection	NR	NR	500.00 µg/ml	K. pneumoniae	0	PMID:39214978
+2	R3-M0266	RQIKIWFQNRRWRWKK	PMID:39214978	eq	214.61182001210577	MIC	0	0	0	0	audit_OK	reference_collection	NR	NR	500.00 µg/ml	K. pneumoniae	0	PMID:39214978
+2	R3-M0277	RQIKIWFQWKRIKWRR	PMID:39214978	eq	6.711486053549157	MIC	0	0	0	0	audit_OK	reference_collection	NR	NR	15.63 µg/ml	K. pneumoniae	0	PMID:39214978
+2	R3-M0255	RQIKIWFQWRRWKWKK	PMID:39214978	eq	6.5841470420751005	MIC	0	0	0	0	audit_OK	reference_collection	NR	NR	15.63 µg/ml	K. pneumoniae	0	PMID:39214978
+2	R3-M0278	RQIRIWFQWKRWKWKR	PMID:39214978	eq	13.010548494748235	MIC	0	0	0	0	audit_OK	reference_collection	NR	NR	31.25 µg/ml	K. pneumoniae	0	PMID:39214978
+2	R3-M0802	RRRLQLLDAVLKYLKRRR	PMID:42428866	eq	4.0	MIC	0	0	0	0	unaudited	reference_collection	NR	amidated	4 (4) μM	K. p.	0	PMID:42428866
+2	R3-M0804	RRRLQLLDAVLRRR	PMID:42428866	eq	128.0	MIC	0	0	0	0	unaudited	reference_collection	NR	amidated	128 (128) μM	K. p.	0	PMID:42428866
+2	R3-M0805	RRRLQLLRRRKYLK	PMID:42428866	eq	128.0	MIC	0	0	0	0	unaudited	reference_collection	NR	amidated	128 (128) μM	K. p.	0	PMID:42428866
+2	R3-M0806	RRRRRRGSGSGSLQLLDAVLKYLK	PMID:42428866	eq	8.0	MIC	0	0	0	0	unaudited	reference_collection	NR	amidated	8 (8) μM	K. p.	0	PMID:42428866
+2	R3-M1030	RRWIALWLR	PMID:34830401	eq	32.0	MIC	0	0	0	0	audit_OK	reference_collection	NR	amidated	32 μM	K. pneumoniae	0	PMID:34830401
+2	R3-M1032	RRWIALWLR	PMID:34830401	eq	32.0	MIC	0	0	0	0	audit_OK	clinical_isolate	NR	amidated	32 μM	CRKP K1	0	PMID:34830401
+2	R3-M1034	RRWIALWLR	PMID:34830401	eq	32.0	MIC	0	0	0	0	audit_OK	clinical_isolate	NR	amidated	32 μM	CRKP K2	0	PMID:34830401
+2	R3-M1086	RWARRAWRAW	PMID:36574364	gt	70.73853720910722	MIC	0	0	0	0	unaudited	reference_collection	NR	amidated	>100 (>70.74) μg/mL	K. pneumoniae (ATCCBAA-1705)	0	PMID:36574364
+2	R3-M1091	RWARRWARWWR	PMID:36574364	gt	59.34793826746158	MIC	0	0	0	0	unaudited	reference_collection	NR	amidated	>100 (>59.35) μg/mL	K. pneumoniae (ATCCBAA-1705)	0	PMID:36574364
+2	R3-M1096	RWARRWARWWRR	PMID:36574364	gt	54.313407916505085	MIC	0	0	0	0	unaudited	reference_collection	NR	amidated	>100 (>54.31) μg/mL	K. pneumoniae (ATCCBAA-1705)	0	PMID:36574364
+2	R3-M1098	RWARRWARWWRR	PMID:36574364	gt	54.313407916505085	MIC	0	0	0	0	unaudited	reference_collection	NR	amidated	>100 (>53.10) μg/mL	K. pneumoniae (ATCCBAA-1705)	0	PMID:36574364
+2	R3-M1078	RWARRWWRA	PMID:36574364	gt	74.48357927562932	MIC	0	0	0	0	unaudited	reference_collection	NR	amidated	>100 (>74.48) μg/mL	K. pneumoniae (ATCCBAA-1705)	0	PMID:36574364
+2	R3-M0279	RWIKIWFIWRRWRWRK	PMID:39214978	eq	50.545450104806996	MIC	0	0	0	0	audit_OK	reference_collection	NR	NR	125.00 µg/ml	K. pneumoniae	0	PMID:39214978
+2	R3-M0251	RWIKIWFQIRRWKWKK	PMID:39214978	eq	13.247629998993178	MIC	0	0	0	0	audit_OK	reference_collection	NR	NR	31.25 µg/ml	K. pneumoniae	0	PMID:39214978
+2	R3-M0271	RWIKIWFQIRRWKWRK	PMID:39214978	eq	13.092153384401248	MIC	0	0	0	0	audit_OK	reference_collection	NR	NR	31.25 µg/ml	K. pneumoniae	0	PMID:39214978
+2	R3-M0272	RWIKIWFQIRRWRWKK	PMID:39214978	eq	19.640324821143377	MIC	0	0	0	0	audit_OK	reference_collection	NR	NR	46.88 µg/ml	K. pneumoniae	0	PMID:39214978
+2	R3-M0258	RWIKIWFQNRRWKWKK	PMID:39214978	eq	158.9079405619891	MIC	0	0	0	0	audit_OK	reference_collection	NR	NR	375.00 µg/ml	K. pneumoniae	0	PMID:39214978
+2	R3-M0269	RWIKIWFQWRKIRWKK	PMID:39214978	eq	13.247629998993178	MIC	0	0	0	0	audit_OK	reference_collection	NR	NR	31.25 µg/ml	K. pneumoniae	0	PMID:39214978
+2	R3-M0259	RWIKIWFQWRRWKWKK	PMID:39214978	eq	25.699369271687683	MIC	0	0	0	0	audit_OK	reference_collection	NR	NR	62.50 µg/ml	K. pneumoniae	0	PMID:39214978
+2	R3-M1092	RWIRRWIRWWR	PMID:36574364	eq	56.52464867528551	MIC	0	0	0	0	unaudited	reference_collection	NR	amidated	100 (56.52) μg/mL	K. pneumoniae (ATCCBAA-1705)	0	PMID:36574364
+2	R3-M1094	RWIRRWIRWWR	PMID:36574364	eq	56.52464867528551	MIC	0	0	0	0	unaudited	reference_collection	NR	amidated	100 (55.21) μg/mL	K. pneumoniae (ATCCBAA-1705)	0	PMID:36574364
+2	R3-M1101	RWIRRWIRWWRR	PMID:36574364	eq	6.492402953638218	MIC	0	0	0	0	unaudited	reference_collection	NR	amidated	12.5 (6.49) μg/mL	K. pneumoniae (ATCCBAA-1705)	0	PMID:36574364
+2	R3-M1103	RWIRRWIRWWRR	PMID:36574364	eq	12.984805907276437	MIC	0	0	0	0	unaudited	reference_collection	NR	amidated	25 (12.70) μg/mL	K. pneumoniae (ATCCBAA-1705)	0	PMID:36574364
+2	R3-M1093	RWLRRWLRWWR	PMID:36574364	eq	28.262324337642756	MIC	0	0	0	0	unaudited	reference_collection	NR	amidated	50 (28.26) μg/mL	K. pneumoniae (ATCCBAA-1705)	0	PMID:36574364
+2	R3-M1095	RWLRRWLRWWR	PMID:36574364	eq	28.262324337642756	MIC	0	0	0	0	unaudited	reference_collection	NR	amidated	50 (27.61) μg/mL	K. pneumoniae (ATCCBAA-1705)	0	PMID:36574364
+2	R3-M1105	RWLRRWLRWWRR	PMID:36574364	eq	6.492402953638218	MIC	0	0	0	0	unaudited	reference_collection	NR	amidated	12.5 (6.49) μg/mL	K. pneumoniae (ATCCBAA-1705)	0	PMID:36574364
+2	R3-M1107	RWLRRWLRWWRR	PMID:36574364	eq	6.492402953638218	MIC	0	0	0	0	unaudited	reference_collection	NR	amidated	12.5 (6.35) μg/mL	K. pneumoniae (ATCCBAA-1705)	0	PMID:36574364
+2	R3-M1079	RWWRAAWRR	PMID:36574364	gt	74.48357927562932	MIC	0	0	0	0	unaudited	reference_collection	NR	amidated	>100 (>74.48) μg/mL	K. pneumoniae (ATCCBAA-1705)	0	PMID:36574364
+2	R3-M1080	RWWRRAWAR	PMID:36574364	gt	74.48357927562932	MIC	0	0	0	0	unaudited	reference_collection	NR	amidated	>100 (>74.48) μg/mL	K. pneumoniae (ATCCBAA-1705)	0	PMID:36574364
+2	R3-M1072	RWWRRAWR	PMID:36574364	gt	78.64732886144621	MIC	0	0	0	0	unaudited	reference_collection	NR	amidated	>100 (>78.65) μg/mL	K. pneumoniae (ATCCBAA-1705)	0	PMID:36574364
+2	R3-M1076	RWWRRAWRA	PMID:36574364	gt	74.48357927562932	MIC	0	0	0	0	unaudited	reference_collection	NR	amidated	>100 (>74.48) μg/mL	K. pneumoniae (ATCCBAA-1705)	0	PMID:36574364
+2	R3-M1084	RWWRRAWRAA	PMID:36574364	gt	70.73853720910722	MIC	0	0	0	0	unaudited	reference_collection	NR	amidated	>100 (>70.74) μg/mL	K. pneumoniae (ATCCBAA-1705)	0	PMID:36574364
+2	R3-M0143	SLKYWIRYKRQGAARF	PMID:40676915	eq	12.5	MIC	0	0	0	0	audit_OK	reference_collection	NR	amidated	12.5 μM	Klebsiella pneumoniae ATCC 700603	0	PMID:40676915
+2	R3-M0289	THRPPMWSPVWP	PMID:38534674	eq	8.0	MIC	0	0	0	0	audit_OK	reference_collection	NR	NR	8 µM	K. pneumoniae	0	PMID:38534674
+2	R3-M0525	TVAAQLLKKARCKLDKSC	PMID:34584638	gt	512.0	MIC	0	0	0	0	audit_EXCLUDE_DS_ERR_COLUMN	reference_collection	NR	NR	>512 μM	K. pneumoniae	1	PMID:34584638
+2	R3-M0509	VIFKVFWRCKAAFC	PMID:38794259	eq	128.0	MIC	0	0	0	0	audit_OK	reference_collection	NR	NR	128 μM	K. pneumoniae (ATCC CRM 43861)	0	PMID:38794259
+2	R3-M0177	VKWKVKWKCWTKSKPPKPCK	PMID:41594688	eq	64.0	MIC	0	0	0	0	audit_OK	reference_collection	NR	amidated	64 μM	K. pneumoniae (ATCC CRM 43861)	0	PMID:41594688
+2	R3-M0178	VKWKVKWKCWTKSKPPKPK	PMID:41594688	eq	64.0	MIC	0	0	0	0	audit_OK	reference_collection	NR	amidated	64 μM	K. pneumoniae (ATCC CRM 43861)	0	PMID:41594688
+2	R3-M0089	WIKAVLKVLKW	PMID:无	eq	23.124959621652536	MIC	0	0	0	0	audit_OK	reference_collection	NR	NR	32 µg/mL	K. pneumoniae ATCC 700603	0	PMID:无
+2	R3-M0072	WKRIKALRLSLRFKL	PMID:42922494	gt	64.0	MIC	0	0	0	0	audit_OK	reference_collection	NR	NR	>64 μM	K. pneumoniae ATCC BAA-2342	0	PMID:42922494
+2	R3-M0071	WMTIHALKLSLSFKL	PMID:42922494	gt	64.0	MIC	0	0	0	0	audit_OK	reference_collection	NR	NR	>64 μM	K. pneumoniae ATCC BAA-2342	0	PMID:42922494

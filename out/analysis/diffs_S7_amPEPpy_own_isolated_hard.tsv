@@ -1,0 +1,5 @@
+config	vs	metric	point	lo	hi	verdict	n_pos	n_neg
+S7_amPEPpy_own_isolated_hard	amPEPpy	d_auroc	0.25765511684125697	0.07405066768086546	0.41602075443719483	E1 better	102	219
+S7_amPEPpy_own_isolated_hard	amPEPpy	d_rec_fpr5	0.2156862745098039	-0.18291970802919705	0.46718080176109367	cannot separate	102	219
+S7_amPEPpy_own_isolated_hard	Net charge	d_auroc	0.10609723341391353	0.04024619197774427	0.19620524117949353	E1 better	102	219
+S7_amPEPpy_own_isolated_hard	Net charge	d_rec_fpr5	0.28431372549019607	-0.13451348960636883	0.5653145987981618	cannot separate	102	219

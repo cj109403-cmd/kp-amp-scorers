@@ -1,0 +1,16 @@
+set	feature	pos_mean	neg_mean	pos_median	neg_median	smd	mean_match_dist
+eval_hard	length	19.0873	19.0873	19.0	19.0	0.0	0.305
+eval_hard	charge	5.8492	5.7968	6.0	6.0	-0.025	0.305
+eval_hard	kr_frac	0.3279	0.3231	0.35	0.35	-0.042	0.305
+eval_hard	hyd_frac	0.4891	0.4778	0.5	0.4783	-0.118	0.305
+eval_hard	w_frac	0.0427	0.024	0.0	0.0	-0.267	0.305
+eval_easy	length	19.0873	19.0873	19.0	19.0	0.0	
+eval_easy	charge	5.8492	0.7968	6.0	1.0	-2.017	
+eval_easy	kr_frac	0.3279	0.1535	0.35	0.1333	-1.546	
+eval_easy	hyd_frac	0.4891	0.3963	0.5	0.3889	-0.815	
+eval_easy	w_frac	0.0427	0.008	0.0	0.0	-0.55	
+cal_easy	length	19.0873	19.0873	19.0	19.0	0.0	
+cal_easy	charge	5.8492	0.782	6.0	1.0	-1.973	
+cal_easy	kr_frac	0.3279	0.1542	0.35	0.1364	-1.535	
+cal_easy	hyd_frac	0.4891	0.3979	0.5	0.3889	-0.792	
+cal_easy	w_frac	0.0427	0.0068	0.0	0.0	-0.569	

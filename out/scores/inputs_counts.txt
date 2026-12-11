@@ -1,0 +1,9 @@
+role      set           
+lit       lit_inactive32     131
+          lit_indet32         28
+          lit_pos32          181
+pub_hard  pub_hard_H2        217
+window    cal_easy          1890
+          eval_easy         1260
+          eval_hard         1260
+n_all 4967

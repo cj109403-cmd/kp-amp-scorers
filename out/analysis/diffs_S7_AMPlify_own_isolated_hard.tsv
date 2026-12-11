@@ -1,0 +1,5 @@
+config	vs	metric	point	lo	hi	verdict	n_pos	n_neg
+S7_AMPlify_own_isolated_hard	AMPlify	d_auroc	0.20366834170854275	0.08556971901019023	0.29233933816949004	E1 better	100	199
+S7_AMPlify_own_isolated_hard	AMPlify	d_rec_fpr5	0.28	-0.16210242587601076	0.5114366883116883	cannot separate	100	199
+S7_AMPlify_own_isolated_hard	Net charge	d_auroc	0.11228643216080403	0.040279249863484	0.20314906694312795	E1 better	100	199
+S7_AMPlify_own_isolated_hard	Net charge	d_rec_fpr5	0.28	-0.1569327731092437	0.5941535729659921	cannot separate	100	199
