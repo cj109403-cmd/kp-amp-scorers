@@ -1,0 +1,13 @@
+# Versions of the packages in the one environment in which this code was run (see docs/ENVIRONMENT.md).
+# Python 3.12.16. Other versions have not been tested.
+# torch 2.11.0+cu130 is a CUDA 13.0 build that is not on PyPI; the next line points pip to the PyTorch package
+# index for it [not tested: no network when this file was written]. For another CUDA build, change the
+# index and the torch line together.
+--extra-index-url https://download.pytorch.org/whl/cu130
+torch==2.11.0+cu130
+transformers==4.57.6
+esm==3.4.1.post1
+peft==0.22.0
+biopython==1.88
+numpy==2.5.5
+safetensors==0.8.0

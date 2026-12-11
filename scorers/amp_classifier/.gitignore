@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.eggs/
+
+# environments
+.venv/
+venv/
+
+# test and lint caches
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# editors and OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# outputs of runs
+my_output*.tsv
+*.meta.json
+
+# model files are distributed separately (see model/README.md)
+model/*
+!model/README.md
+model/**/*.pt
+model/**/*.npz
+*.safetensors
+
+# data tables are not part of this repository (see docs/DATA.md)
+/data/

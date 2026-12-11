@@ -1,0 +1,5 @@
+# Keep line endings as they are in the repository: SHA256SUMS.txt and the example files are checked byte for byte.
+* text=auto eol=lf
+*.npz binary
+*.safetensors binary
+*.pt binary
