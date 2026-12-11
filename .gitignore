@@ -1,0 +1,19 @@
+external/
+__pycache__/
+*.pyc
+logs/
+*.7z
+
+# model files, caches and local data that sit next to the code but are not part of the repository
+*.npz
+*.pt
+*.safetensors
+scorers/kp_mic_ranker/cache/
+scorers/kp_mic_ranker/data/
+# local tooling
+.venv/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,5 @@
+# Extra packages for rebuilding the negative windows and the homology isolation (scripts/s2_negatives_v2.py, s3_isolation_v2.py, s4_hard_public.py,
+# leak_audit l1 / l2).  These need the external data of docs/HOW_TO_GET_DATA.md.  Versions are those of the original 'amp-esmc' environment (docs/e1_env/pip_freeze_amp-esmc_env.txt).
+-r requirements.txt
+edlib==1.3.9.post1
+scipy==1.18.1

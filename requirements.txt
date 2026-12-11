@@ -1,0 +1,4 @@
+# Statistics-only reproduction (selfcheck/, scripts/s2 s3 s3b s5 s6, leak_audit l2b l3b l4, ensemble_vote).  No GPU, no model.
+# Versions are the ones the pack was checked with (python 3.10, numpy 2.2.6, pandas 2.3.3); the original run used numpy 2.5.5 / pandas 3.1.1; both gave identical numbers.
+numpy>=1.26
+pandas>=2.0

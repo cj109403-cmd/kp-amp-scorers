@@ -1,0 +1,2 @@
+# Keep bytes exactly as committed: the hashes in SHA256SUMS.txt and the byte-for-byte checks in selfcheck must hold on every platform.
+* -text
